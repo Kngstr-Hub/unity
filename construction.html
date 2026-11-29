@@ -76,7 +76,10 @@ input,select,textarea{font-family:inherit}
   </div>
 </sc-if>
 
-<main style="flex:1">
+<sc-if value="{{ isSoon }}" hint-placeholder-val="{{ false }}">
+  <div role="status" style="position:fixed;left:50%;bottom:clamp(14px,3vh,28px);transform:translateX(-50%);z-index:18;pointer-events:none;max-width:calc(100vw - 32px);text-align:center;padding:13px 24px;border-radius:999px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#FFFFFF;border:1px solid rgba(255,255,255,.45);background:linear-gradient(160deg,rgba(46,58,50,.78),rgba(20,26,22,.66));-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 14px 40px rgba(10,10,10,.3)">Coming 2027 · Preview only · Not yet available</div>
+</sc-if>
+<main style="flex:1;opacity:{{ dimOp }};filter:{{ dimFilter }};transition:opacity .3s">
 
 <sc-if value="{{ isLanding }}" hint-placeholder-val="{{ false }}">
   <section data-screen-label="Welcome" style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,4vw,48px) clamp(64px,8vw,112px)">
@@ -87,7 +90,7 @@ input,select,textarea{font-family:inherit}
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px">
       <sc-for list="{{ divCards }}" as="d" hint-placeholder-count="3">
-        <button onClick="{{ d.onClick }}" aria-disabled="{{ d.soon }}" style="position:relative;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;border:0;padding:0;cursor:{{ d.cursor }};aspect-ratio:4/5;max-height:560px;width:100%;background:#2E3A32 center/cover no-repeat;background-image:{{ d.bg }};color:#FFFFFF;overflow:hidden">
+        <button onClick="{{ d.onClick }}" style="position:relative;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;border:0;padding:0;cursor:{{ d.cursor }};aspect-ratio:4/5;max-height:560px;width:100%;background:#2E3A32 center/cover no-repeat;background-image:{{ d.bg }};color:#FFFFFF;overflow:hidden">
           <span style="position:absolute;inset:0;background:{{ d.shade }}"></span>
           <span aria-hidden="true" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:{{ d.badgeDisplay }};white-space:nowrap;padding:14px 26px;border-radius:999px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:#FFFFFF;border:1px solid rgba(255,255,255,.55);background:linear-gradient(160deg,rgba(255,255,255,.26),rgba(255,255,255,.10));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 32px rgba(10,10,10,.28)">Coming 2027</span>
           <span style="position:relative;display:grid;gap:10px;padding:clamp(22px,2.4vw,32px);opacity:{{ d.textOp }}">
@@ -471,7 +474,7 @@ class Component extends DCLogic {
   renderVals() {
     const page = 'construction';
     const pm = !['landing','realtor','construction'].includes(page);
-    const divNav = [['realtor','Buy & Sell']];
+    const divNav = [['realtor','Buy & Sell'],['home','Property Management'],['construction','Construction']];
     const nav = (pm ? [['services','Services'],['areas','Areas'],['rentals','Rentals'],['about','About'],['faq','FAQ']] : divNav).map(([id,label]) => ({
       label, onClick: this.go(id), color: page === id ? '#0A0A0A' : '#0A0A0A', line: page === id ? '#A8864F' : 'transparent'
     }));
@@ -563,8 +566,8 @@ class Component extends DCLogic {
       { id: 'home', num: '01', soon: true, title: 'Property Management', blurb: 'Full-service management for San Diego rental owners.', img: 'assets/photo-living.png' },
       { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'Buyer rebates at closing and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
       { id: 'construction', num: '03', soon: true, title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
-    ].map(d => ({ ...d, onClick: d.soon ? (e) => { if (e && e.preventDefault) e.preventDefault(); } : this.go(d.id), bg: 'url("' + d.img + '")',
-      cursor: d.soon ? 'default' : 'pointer', badgeDisplay: d.soon ? 'block' : 'none', textOp: d.soon ? 0.8 : 1, cta: d.soon ? 'Coming 2027' : d.cta,
+    ].map(d => ({ ...d, onClick: this.go(d.id), bg: 'url("' + d.img + '")',
+      cursor: 'pointer', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
       shade: d.soon ? 'linear-gradient(180deg,rgba(20,26,22,.50) 0%,rgba(10,10,10,.82) 100%)' : 'linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.78) 100%)' }));
     const toLead = (e) => { if (e && e.preventDefault) e.preventDefault(); const el = document.getElementById('interest-list'); if (el) el.scrollIntoView({ behavior: 'smooth' }); else window.location.href = 'realtor.html#interest-list'; };
     const [brandSub1, brandSub2] = page === 'landing' ? ['Real Estate','San Diego'] : page === 'realtor' ? ['Buy &','Sell'] : page === 'construction' ? ['Construction &','Remodeling'] : ['Property','Management'];
@@ -575,12 +578,12 @@ class Component extends DCLogic {
       showSample: this.props.showSampleLabels ?? true,
       isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
-      isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: pm && page !== 'contact',
+      isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,
       submit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
       resetForm: () => this.setState({ sent: false }),
       isMobile: this.state.mobile, isDesktop: !this.state.mobile, menuOpen: open, menuHidden: !open, menuLabel: open ? 'Close menu' : 'Open menu',
-      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), mobileNav, mGoContact: this.go('contact'), ctaClick: pm ? this.go('contact') : toLead, ctaLabel: pm ? 'Get a proposal' : 'Join the interest list', goRealtor: this.go('realtor'),
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), mobileNav, mGoContact: this.go('contact'), ctaClick: toLead, ctaLabel: 'Join the interest list', isSoon: pm || page === 'construction', dimOp: pm ? 0.55 : 1, dimFilter: pm ? 'grayscale(.35)' : 'none', goRealtor: this.go('realtor'),
       menuOpacity: open ? 1 : 0, menuVis: open ? 'visible' : 'hidden', footOp: open ? 1 : 0, footTf: open ? 'none' : 'translateY(14px)',
       barTop: open ? '22px' : '17px', barBot: open ? '22px' : '27px', barTopT: open ? 'rotate(45deg)' : 'none', barBotT: open ? 'rotate(-45deg)' : 'none',
       goHome: this.go('home'), goServices: this.go('services'), goAreas: this.go('areas'), goAbout: this.go('about'), goContact: this.go('contact'),
