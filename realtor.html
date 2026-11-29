@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<script src="./i18n.js"></script>
 </head>
 <body>
 <x-dc>
@@ -54,6 +55,9 @@ input,select,textarea{font-family:inherit}
       <sc-for list="{{ nav }}" as="item" hint-placeholder-count="5">
         <button onClick="{{ item.onClick }}" style="background:none;border:0;border-bottom:1px solid {{ item.line }};padding:6px 0;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:{{ item.color }}" style-hover="color:#5B6878">{{ item.label }}</button>
       </sc-for>
+      <div role="group" aria-label="Language" style="display:flex;border:1px solid rgba(10,23,38,.25)">
+        <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button onClick="{{ l.pick }}" aria-pressed="{{ l.on }}" style="border:0;border-radius:0;padding:9px 10px;font-size:11px;letter-spacing:.06em;font-weight:600;cursor:pointer;background:{{ l.bg }};color:{{ l.fg }}">{{ l.short }}</button></sc-for>
+      </div>
       <button onClick="{{ ctaClick }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:10px 18px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">{{ ctaLabel }}</button>
     </nav>
     </sc-if>
@@ -70,6 +74,9 @@ input,select,textarea{font-family:inherit}
       </sc-for>
     </nav>
     <div style="margin-top:auto;padding-top:28px;display:grid;gap:18px;opacity:{{ footOp }};transform:{{ footTf }};transition:opacity .6s cubic-bezier(.2,.7,.2,1) .42s,transform .6s cubic-bezier(.2,.7,.2,1) .42s">
+      <div role="group" aria-label="Language" style="display:flex;border:1px solid rgba(10,23,38,.25)">
+        <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button onClick="{{ l.pick }}" aria-pressed="{{ l.on }}" style="flex:1;border:0;border-radius:0;padding:14px 10px;font-size:14px;font-weight:600;cursor:pointer;background:{{ l.bg }};color:{{ l.fg }}">{{ l.full }}</button></sc-for>
+      </div>
       <button onClick="{{ ctaClick }}" style="background:#2E3A32;color:#FFFFFF;border:0;border-radius:0;padding:16px 24px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer">{{ ctaLabel }}</button>
       <a href="tel:8583378615" style="display:flex;align-items:center;justify-content:center;gap:10px;background:#FFFFFF;color:#2E3A32;border:1px solid rgba(46,58,50,.3);padding:15px 24px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;text-decoration:none">Call Us · 858-337-8615</a>
     </div>
@@ -87,6 +94,9 @@ input,select,textarea{font-family:inherit}
       <h1 style="margin:0;font-family:'Roboto',sans-serif;font-size:clamp(30px,6vw,68px);letter-spacing:.24em;line-height:1.05;margin-right:-.24em"><span style="font-weight:700">UNITY</span><span style="font-weight:300">GROUP</span></h1>
       <div style="font-size:clamp(10px,1.2vw,13px);letter-spacing:.5em;text-transform:uppercase;margin-right:-.5em">Real Estate · San Diego</div>
       <p style="margin:18px 0 0;font-size:17px;line-height:1.65;color:#3A4756;max-width:560px">Helping San Diego buyers and sellers today. Property management and construction services are coming in 2027.</p>
+      <div role="group" aria-label="Language" style="margin-top:22px;display:inline-flex;gap:4px;padding:5px;border-radius:999px;border:1px solid rgba(10,23,38,.14);background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(255,255,255,.45));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 20px rgba(10,23,38,.08)">
+        <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button onClick="{{ l.pick }}" aria-pressed="{{ l.on }}" style="border:0;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;background:{{ l.bg }};color:{{ l.fg }};transition:background .2s,color .2s">{{ l.full }}</button></sc-for>
+      </div>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px">
       <sc-for list="{{ divCards }}" as="d" hint-placeholder-count="3">
@@ -765,6 +775,10 @@ class Component extends DCLogic {
       opts: d.options.map(o => ({ label: o, sel: o === value, mark: o === value ? '✓' : '', weight: o === value ? 600 : 400,
         bg: o === value ? 'rgba(255,255,255,.55)' : 'transparent',
         pick: () => this.setState(s => ({ selVals: { ...(s.selVals || {}), [d.name]: o }, selOpen: null })) })) }; });
+    const curLang = (typeof window !== 'undefined' && window.UnityLang) ? window.UnityLang.get() : 'en';
+    const langs = [['en','EN','English'],['zh','中文','中文'],['es','ES','Español']].map(([code, short, full]) => ({ code, short, full, on: curLang === code,
+      bg: curLang === code ? '#2E3A32' : 'transparent', fg: curLang === code ? '#FFFFFF' : '#0A0A0A',
+      pick: () => { if (window.UnityLang) window.UnityLang.set(code); this.setState({ lang: code }); } }));
     const ib = o => ({ ...o, iconBg: o.icon ? 'url("' + o.icon + '")' : 'none' });
     return {
       nav, regions, allAreas, services: services.map(ib), steps, proof: proof.map(ib), reviews, filters, faqs, creds, values, fields,
@@ -772,7 +786,7 @@ class Component extends DCLogic {
       showSample: this.props.showSampleLabels ?? true,
       isRealtor: page === 'realtor', rebateRows, buyerPoints, tiers, stagingNote, reSteps, examplePrice: money(exPrice),
       submitLead, toInterest, leadSelects, yes: true, leadOpen: !this.state.leadSent, leadSent: !!this.state.leadSent, leadErr: !!this.state.leadErr, leadBtn: this.state.leadBusy ? 'Sending…' : 'Join the interest list',
-      isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
+      langs, isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
       isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,
