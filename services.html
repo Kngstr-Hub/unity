@@ -53,7 +53,7 @@ input,select,textarea{font-family:inherit}
       <sc-for list="{{ nav }}" as="item" hint-placeholder-count="5">
         <button onClick="{{ item.onClick }}" style="background:none;border:0;border-bottom:1px solid {{ item.line }};padding:6px 0;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:{{ item.color }}" style-hover="color:#5B6878">{{ item.label }}</button>
       </sc-for>
-      <button onClick="{{ goContact }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:10px 18px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">Get a proposal</button>
+      <button onClick="{{ ctaClick }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:10px 18px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">{{ ctaLabel }}</button>
     </nav>
     </sc-if>
   </div>
@@ -69,7 +69,7 @@ input,select,textarea{font-family:inherit}
       </sc-for>
     </nav>
     <div style="margin-top:auto;padding-top:28px;display:grid;gap:18px;opacity:{{ footOp }};transform:{{ footTf }};transition:opacity .6s cubic-bezier(.2,.7,.2,1) .42s,transform .6s cubic-bezier(.2,.7,.2,1) .42s">
-      <button onClick="{{ mGoContact }}" style="background:#2E3A32;color:#FFFFFF;border:0;border-radius:0;padding:16px 24px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer">Get a proposal</button>
+      <button onClick="{{ ctaClick }}" style="background:#2E3A32;color:#FFFFFF;border:0;border-radius:0;padding:16px 24px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer">{{ ctaLabel }}</button>
       <a href="tel:8583378615" style="display:flex;align-items:center;justify-content:center;gap:10px;background:#FFFFFF;color:#2E3A32;border:1px solid rgba(46,58,50,.3);padding:15px 24px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;text-decoration:none">Call Us · 858-337-8615</a>
     </div>
   </div>
@@ -82,17 +82,18 @@ input,select,textarea{font-family:inherit}
     <div style="display:grid;gap:14px;justify-items:center;text-align:center;margin-bottom:clamp(40px,5vw,64px)">
       <h1 style="margin:0;font-family:'Roboto',sans-serif;font-size:clamp(30px,6vw,68px);letter-spacing:.24em;line-height:1.05;margin-right:-.24em"><span style="font-weight:700">UNITY</span><span style="font-weight:300">GROUP</span></h1>
       <div style="font-size:clamp(10px,1.2vw,13px);letter-spacing:.5em;text-transform:uppercase;margin-right:-.5em">Real Estate · San Diego</div>
-      <p style="margin:18px 0 0;font-size:17px;line-height:1.65;color:#3A4756;max-width:560px">One team for buying, selling, managing, and building in San Diego County. Where would you like to start?</p>
+      <p style="margin:18px 0 0;font-size:17px;line-height:1.65;color:#3A4756;max-width:560px">Helping San Diego buyers and sellers today. Property management and construction services are coming in 2027.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px">
       <sc-for list="{{ divCards }}" as="d" hint-placeholder-count="3">
-        <button onClick="{{ d.onClick }}" style="position:relative;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;border:0;padding:0;cursor:pointer;aspect-ratio:4/5;max-height:560px;width:100%;background:#2E3A32 center/cover no-repeat;background-image:{{ d.bg }};color:#FFFFFF;overflow:hidden" style-hover="filter:brightness(1.08)">
-          <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.78) 100%)"></span>
-          <span style="position:relative;display:grid;gap:10px;padding:clamp(22px,2.4vw,32px)">
+        <button onClick="{{ d.onClick }}" aria-disabled="{{ d.soon }}" style="position:relative;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;border:0;padding:0;cursor:{{ d.cursor }};aspect-ratio:4/5;max-height:560px;width:100%;background:#2E3A32 center/cover no-repeat;background-image:{{ d.bg }};color:#FFFFFF;overflow:hidden">
+          <span style="position:absolute;inset:0;background:{{ d.shade }}"></span>
+          <span aria-hidden="true" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:{{ d.badgeDisplay }};white-space:nowrap;padding:14px 26px;border-radius:999px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:#FFFFFF;border:1px solid rgba(255,255,255,.55);background:linear-gradient(160deg,rgba(255,255,255,.26),rgba(255,255,255,.10));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 32px rgba(10,10,10,.28)">Coming 2027</span>
+          <span style="position:relative;display:grid;gap:10px;padding:clamp(22px,2.4vw,32px);opacity:{{ d.textOp }}">
             <span style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:#E3CFA4">{{ d.num }}</span>
             <span style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(24px,2.4vw,32px);line-height:1.15">{{ d.title }}</span>
             <span style="font-size:15px;line-height:1.55;color:#E7EBE3;max-width:340px">{{ d.blurb }}</span>
-            <span style="margin-top:8px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600">{{ d.cta }} →</span>
+            <span style="margin-top:8px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600">{{ d.cta }}</span>
           </span>
         </button>
       </sc-for>
@@ -103,12 +104,9 @@ input,select,textarea{font-family:inherit}
 <sc-if value="{{ isConstruction }}" hint-placeholder-val="{{ false }}">
   <section data-screen-label="Construction" style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px) clamp(72px,9vw,120px)">
     <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#5B6878;font-weight:500;margin-bottom:22px">Construction &amp; Remodeling</div>
-    <h1 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;margin:0 0 26px;max-width:960px;text-wrap:balance">This page is being built.</h1>
-    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:640px;margin:0 0 30px">Full details on our construction and remodeling services are coming soon. In the meantime, call or email to talk through your project.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center">
-      <a href="tel:8583378615" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;padding:13px 26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500">Call 858-337-8615</a>
-      <a href="mailto:KKestatemanagement@gmail.com" style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:#0A0A0A">Email us</a>
-    </div>
+    <h1 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;margin:0 0 26px;max-width:960px;text-wrap:balance">Coming 2027.</h1>
+    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:640px;margin:0 0 30px">Construction and remodeling will join the Unity Group family in 2027. We are not offering these services yet.</p>
+    <button onClick="{{ goRealtor }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:13px 26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">See Buy &amp; Sell</button>
   </section>
 </sc-if>
 
@@ -472,7 +470,7 @@ class Component extends DCLogic {
   renderVals() {
     const page = 'services';
     const pm = !['landing','realtor','construction'].includes(page);
-    const divNav = [['realtor','Buy & Sell'],['home','Property Management'],['construction','Construction']];
+    const divNav = [['realtor','Buy & Sell']];
     const nav = (pm ? [['services','Services'],['areas','Areas'],['rentals','Rentals'],['about','About'],['faq','FAQ']] : divNav).map(([id,label]) => ({
       label, onClick: this.go(id), color: page === id ? '#0A0A0A' : '#0A0A0A', line: page === id ? '#A8864F' : 'transparent'
     }));
@@ -561,10 +559,13 @@ class Component extends DCLogic {
       { label: 'Neighborhood', type: 'text', ph: 'e.g. La Jolla', req: false },
     ];
     const divCards = [
-      { id: 'realtor', num: '01', title: 'Buy & Sell', blurb: 'Buyer rebates at closing and listing packages with the fee published up front.', cta: 'See how it works', img: 'assets/photo-backyard.png' },
-      { id: 'home', num: '02', title: 'Property Management', blurb: 'Leasing, rent collection, maintenance, and reporting for San Diego rental owners.', cta: 'Explore management', img: 'assets/photo-living.png' },
-      { id: 'construction', num: '03', title: 'Construction & Remodeling', blurb: 'Renovation and building projects, managed from plans to final walkthrough.', cta: 'Learn more', img: 'assets/hero-interior.png' },
-    ].map(d => ({ ...d, onClick: this.go(d.id), bg: 'url("' + d.img + '")' }));
+      { id: 'home', num: '01', soon: true, title: 'Property Management', blurb: 'Full-service management for San Diego rental owners.', img: 'assets/photo-living.png' },
+      { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'Buyer rebates at closing and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
+      { id: 'construction', num: '03', soon: true, title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
+    ].map(d => ({ ...d, onClick: d.soon ? (e) => { if (e && e.preventDefault) e.preventDefault(); } : this.go(d.id), bg: 'url("' + d.img + '")',
+      cursor: d.soon ? 'default' : 'pointer', badgeDisplay: d.soon ? 'block' : 'none', textOp: d.soon ? 0.8 : 1, cta: d.soon ? 'Coming 2027' : d.cta,
+      shade: d.soon ? 'linear-gradient(180deg,rgba(20,26,22,.50) 0%,rgba(10,10,10,.82) 100%)' : 'linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.78) 100%)' }));
+    const toLead = (e) => { if (e && e.preventDefault) e.preventDefault(); const el = document.getElementById('interest-list'); if (el) el.scrollIntoView({ behavior: 'smooth' }); else window.location.href = 'realtor.html#interest-list'; };
     const [brandSub1, brandSub2] = page === 'landing' ? ['Real Estate','San Diego'] : page === 'realtor' ? ['Buy &','Sell'] : page === 'construction' ? ['Construction &','Remodeling'] : ['Property','Management'];
     const ib = o => ({ ...o, iconBg: o.icon ? 'url("' + o.icon + '")' : 'none' });
     return {
@@ -578,7 +579,7 @@ class Component extends DCLogic {
       submit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
       resetForm: () => this.setState({ sent: false }),
       isMobile: this.state.mobile, isDesktop: !this.state.mobile, menuOpen: open, menuHidden: !open, menuLabel: open ? 'Close menu' : 'Open menu',
-      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), mobileNav, mGoContact: this.go('contact'),
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), mobileNav, mGoContact: this.go('contact'), ctaClick: pm ? this.go('contact') : toLead, ctaLabel: pm ? 'Get a proposal' : 'Join the interest list', goRealtor: this.go('realtor'),
       menuOpacity: open ? 1 : 0, menuVis: open ? 'visible' : 'hidden', footOp: open ? 1 : 0, footTf: open ? 'none' : 'translateY(14px)',
       barTop: open ? '22px' : '17px', barBot: open ? '22px' : '27px', barTopT: open ? 'rotate(45deg)' : 'none', barBotT: open ? 'rotate(-45deg)' : 'none',
       goHome: this.go('home'), goServices: this.go('services'), goAreas: this.go('areas'), goAbout: this.go('about'), goContact: this.go('contact'),
