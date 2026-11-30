@@ -586,7 +586,7 @@ class Component extends DCLogic {
       cursor: 'pointer', caption: d.soon ? 'Click above to preview now' : 'Available today', capColor: d.soon ? '#5B6878' : '#0A0A0A', dot: d.soon ? '#B9B2A6' : '#A8864F', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
       shade: d.soon ? 'linear-gradient(180deg,rgba(20,26,22,.50) 0%,rgba(10,10,10,.82) 100%)' : 'linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.78) 100%)' }));
     const toLead = (e) => { if (e && e.preventDefault) e.preventDefault(); const el = document.getElementById('interest-list'); if (el) el.scrollIntoView({ behavior: 'smooth' }); else window.location.href = 'realtor.html#interest-list'; };
-    const [brandSub1, brandSub2] = page === 'landing' ? ['Real Estate','San Diego'] : page === 'realtor' ? ['Buy &','Sell'] : page === 'construction' ? ['Construction &','Remodeling'] : ['Property','Management'];
+    const [brandSub1, brandSub2] = page === 'landing' ? ['Real Estate',''] : page === 'realtor' ? ['Buy &','Sell'] : page === 'construction' ? ['Construction &','Remodeling'] : ['Property','Management'];
     const curLang = (typeof window !== 'undefined' && window.UnityLang) ? window.UnityLang.get() : 'en';
     const langs = [['en','EN','English'],['zh','中文','中文'],['es','ES','Español']].map(([code, short, full]) => ({ code, short, full, on: curLang === code,
       bg: curLang === code ? '#2E3A32' : 'transparent', fg: curLang === code ? '#FFFFFF' : '#0A0A0A',
