@@ -595,7 +595,7 @@ class Component extends DCLogic {
       nav, regions, allAreas, services: services.map(ib), steps, proof: proof.map(ib), reviews, filters, faqs, creds, values, fields,
       listings: region === 'All' ? all : all.filter(l => l.region === region),
       showSample: this.props.showSampleLabels ?? true,
-      langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
+      langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
       isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,

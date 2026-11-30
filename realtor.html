@@ -792,7 +792,7 @@ class Component extends DCLogic {
       showSample: this.props.showSampleLabels ?? true,
       isRealtor: page === 'realtor', rebateRows, buyerPoints, tiers, stagingNote, reSteps, examplePrice: money(exPrice),
       submitLead, toInterest, leadSelects, yes: true, leadOpen: !this.state.leadSent, leadSent: !!this.state.leadSent, leadErr: !!this.state.leadErr, leadBtn: this.state.leadBusy ? 'Sending…' : 'Join the interest list',
-      langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
+      langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
       isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,
