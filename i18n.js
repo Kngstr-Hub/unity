@@ -200,10 +200,7 @@
 "买方经纪人佣金",
 "Comisión del agente del comprador"
 ],
-"Buyers get showings and offers. Sellers get their package delivered and the home on the market.": [
-"买家开始看房和出价。卖家的套餐服务落实到位，房屋正式上市。",
-"Los compradores reciben visitas y ofertas. Los vendedores reciben su paquete y la casa sale al mercado."
-],
+"Buyers get showings and offers. Sellers get their selected package service and their home sold.": ["买家开始看房和出价。卖家获得所选套餐的服务，房屋顺利售出。", "Los compradores reciben visitas y ofertas. Los vendedores reciben el servicio del paquete que eligieron y venden su casa."],
 "Buyers see the rebate on the Closing Disclosure. Sellers pay the fee they chose, nothing added.": [
 "买家可在过户结算单 (Closing Disclosure) 上看到返佣。卖家只支付所选套餐的费用，没有任何附加费。",
 "Los compradores ven el reembolso en la Divulgación de Cierre (Closing Disclosure). Los vendedores pagan la tarifa que eligieron, sin cargos adicionales."
