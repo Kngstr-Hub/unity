@@ -1,6 +1,11 @@
 /* Unity Group site translations: English (source), Simplified Chinese, Spanish. */
 (function () {
   var D = {
+"Property Management, Buy & Sell, and Construction across San Diego County.": ["在圣地亚哥县提供物业管理、买房与卖房以及建筑服务。", "Administración de Propiedades, Compra y Venta, y Construcción en todo el condado de San Diego."],
+"UnityGroup - Property Management": ["UnityGroup - 物业管理", "UnityGroup - Administración de Propiedades"],
+"UnityGroup - Buy & Sell": ["UnityGroup - 买房与卖房", "UnityGroup - Compra y Venta"],
+"UnityGroup - Construction": ["UnityGroup - 建筑", "UnityGroup - Construcción"],
+"© 2026 UnityGroup | Real Estate": ["© 2026 UnityGroup | 房地产", "© 2026 UnityGroup | Bienes Raíces"],
 "Click above to preview now": ["点击上方立即预览", "Haga clic arriba para ver la vista previa"],
 "Available today": ["现已开放", "Disponible hoy"],
 "1–2 months": [

@@ -451,13 +451,12 @@ input,select,textarea{font-family:inherit}
 <footer style="background:#2E3A32;color:#C8CFC4">
   <div style="max-width:1240px;margin:0 auto;padding:64px clamp(20px,4vw,48px) 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px">
     <div style="display:grid;gap:14px;align-content:start">
-      <span style="font-family:'Roboto',sans-serif;font-weight:400;font-size:17px;letter-spacing:.42em;color:#FFFFFF">UNITY</span>
-      <span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase">Property Management</span>
-      <span style="font-size:14px;line-height:1.6;max-width:260px">Residential property management for owners and investors across San Diego County.</span>
+      <span style="display:flex;align-items:center;gap:12px;color:#FFFFFF"><span style="font-family:'Roboto',sans-serif;font-size:17px;letter-spacing:.34em;white-space:nowrap"><span style="font-weight:700">UNITY</span><span style="font-weight:300">GROUP</span></span><span style="width:1px;height:20px;background:rgba(255,255,255,.35)"></span><span style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap">Real Estate</span></span>
+      <span style="font-size:14px;line-height:1.6;max-width:280px">Property Management, Buy &amp; Sell, and Construction across San Diego County.</span>
     </div>
     <div style="display:grid;gap:10px;align-content:start">
-      <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#C9A96A;font-weight:600;margin-bottom:6px">Company</span>
-      <sc-for list="{{ nav }}" as="item" hint-placeholder-count="5">
+      <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#C9A96A;font-weight:600;margin-bottom:6px">Services</span>
+      <sc-for list="{{ footNav }}" as="item" hint-placeholder-count="3">
         <button onClick="{{ item.onClick }}" style="background:none;border:0;padding:0;text-align:left;color:#EEF1EA;font-size:15px;cursor:pointer" style-hover="color:#B4C2AE">{{ item.label }}</button>
       </sc-for>
     </div>
@@ -469,12 +468,13 @@ input,select,textarea{font-family:inherit}
     </div>
     <div style="display:grid;gap:10px;align-content:start">
       <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#C9A96A;font-weight:600;margin-bottom:6px">The UNITY family</span>
-      <span style="font-size:15px;color:#FFFFFF">Unity Property Management</span>
-      <span style="font-size:14px">More UNITY companies coming soon.</span>
+      <sc-for list="{{ footNav }}" as="item" hint-placeholder-count="3">
+        <button onClick="{{ item.onClick }}" style="background:none;border:0;padding:0;text-align:left;color:#FFFFFF;font-size:15px;cursor:pointer" style-hover="color:#B4C2AE">{{ item.family }}</button>
+      </sc-for>
     </div>
   </div>
   <div style="max-width:1240px;margin:0 auto;padding:22px clamp(20px,4vw,48px) 32px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:13px">
-    <span>© 2026 Unity Property Management · A UNITY company</span>
+    <span>© 2026 UnityGroup | Real Estate</span>
     <span>CA DRE #02234144 · Affiliated with Allison James Estates &amp; Homes · Equal Housing Opportunity</span>
   </div>
 </footer>
@@ -592,12 +592,13 @@ class Component extends DCLogic {
     const langs = [['en','EN','English'],['zh','中文','中文'],['es','ES','Español']].map(([code, short, full]) => ({ code, short, full, on: curLang === code,
       bg: curLang === code ? '#2E3A32' : 'transparent', fg: curLang === code ? '#FFFFFF' : '#0A0A0A',
       pick: () => { if (window.UnityLang) window.UnityLang.set(code); this.setState({ lang: code }); } }));
+    const footNav = [['home','Property Management'],['realtor','Buy & Sell'],['construction','Construction']].map(([id, label]) => ({ label, family: 'UnityGroup - ' + label, onClick: this.go(id) }));
     const ib = o => ({ ...o, iconBg: o.icon ? 'url("' + o.icon + '")' : 'none' });
     return {
       nav, regions, allAreas, services: services.map(ib), steps, proof: proof.map(ib), reviews, filters, faqs, creds, values, fields,
       listings: region === 'All' ? all : all.filter(l => l.region === region),
       showSample: this.props.showSampleLabels ?? true,
-      langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
+      footNav, langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
       isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,
