@@ -1,6 +1,8 @@
 /* Unity Group site translations: English (source), Simplified Chinese, Spanish. */
 (function () {
   var D = {
+"Preview now": ["立即预览", "Vista previa"],
+"Available today": ["现已开放", "Disponible hoy"],
 "1–2 months": [
 "1–2 个月",
 "1–2 meses"
