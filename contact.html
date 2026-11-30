@@ -582,7 +582,7 @@ class Component extends DCLogic {
       { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'Buyer rebates at closing and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
       { id: 'construction', num: '03', soon: true, title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
     ].map(d => ({ ...d, onClick: this.go(d.id), bg: 'url("' + d.img + '")',
-      cursor: 'pointer', caption: d.soon ? 'Preview now' : 'Available today', capColor: d.soon ? '#5B6878' : '#0A0A0A', dot: d.soon ? '#B9B2A6' : '#A8864F', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
+      cursor: 'pointer', caption: d.soon ? 'Click above to preview now' : 'Available today', capColor: d.soon ? '#5B6878' : '#0A0A0A', dot: d.soon ? '#B9B2A6' : '#A8864F', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
       shade: d.soon ? 'linear-gradient(180deg,rgba(20,26,22,.50) 0%,rgba(10,10,10,.82) 100%)' : 'linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.78) 100%)' }));
     const toLead = (e) => { if (e && e.preventDefault) e.preventDefault(); const el = document.getElementById('interest-list'); if (el) el.scrollIntoView({ behavior: 'smooth' }); else window.location.href = 'realtor.html#interest-list'; };
     const [brandSub1, brandSub2] = page === 'landing' ? ['Real Estate','San Diego'] : page === 'realtor' ? ['Buy &','Sell'] : page === 'construction' ? ['Construction &','Remodeling'] : ['Property','Management'];

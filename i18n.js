@@ -1,7 +1,7 @@
 /* Unity Group site translations: English (source), Simplified Chinese, Spanish. */
 (function () {
   var D = {
-"Preview now": ["立即预览", "Vista previa"],
+"Click above to preview now": ["点击上方立即预览", "Haga clic arriba para ver la vista previa"],
 "Available today": ["现已开放", "Disponible hoy"],
 "1–2 months": [
 "1–2 个月",
