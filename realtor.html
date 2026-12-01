@@ -766,7 +766,7 @@ class Component extends DCLogic {
       data._subject = 'New interest list signup: ' + (data.Name || '');
       data._template = 'table'; data._captcha = 'false';
       this.setState({ leadBusy: true, leadErr: false });
-      fetch('https://formsubmit.co/ajax/KKestatemanagement@gmail.com', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
+      fetch('https://formsubmit.co/ajax/KevinK@UnityGroupSD.com', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
         .then(r => r.json().then(j => { if (!r.ok || String(j.success) === 'false') throw new Error('send failed'); this.setState({ leadSent: true, leadBusy: false }); }))
         .catch(() => this.setState({ leadErr: true, leadBusy: false }));
     };
