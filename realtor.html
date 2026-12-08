@@ -733,7 +733,7 @@ class Component extends DCLogic {
     ];
     const exPrice = 1350000;
     const money = n => '$' + Math.round(n).toLocaleString('en-US');
-    const rebateRows = [2.75, 2.5, 2.0].map(c => { const back = Math.max(c - 1.5, 0); return {
+    const rebateRows = [2.5, 2.25, 2.0].map(c => { const back = Math.max(c - 1.5, 0); return {
       comm: String(c) + '% (' + money(exPrice * c / 100) + ')', keep: '1.5% (' + money(exPrice * 0.015) + ')',
       back: money(exPrice * back / 100) }; });
     const buyerPoints = [
