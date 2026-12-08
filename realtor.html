@@ -748,7 +748,7 @@ class Component extends DCLogic {
       { name: 'Signature', tag: 'Recommended', rate: '2%', pct: 2, inc: 'Includes everything in Essential, plus:', blurb: 'Everything in Essential, plus the video and advertising that gets a listing seen.',
         items: ['Drone aerial video and photos','Cinematic walkthrough video','3D virtual tour and floor plan','Twilight photography','Paid social media ad campaign','Hosted open houses','Mandarin-language marketing on WeChat and Xiaohongshu'] },
       { name: 'Premier', tag: 'Full service', rate: '3%', pct: 3, inc: 'Includes everything in Signature, plus:', blurb: 'Everything in Signature, plus we prepare the home so it sells at its best.',
-        items: ['Professional staging included','Pre-listing home inspection','Deep clean before photos','Repair and prep work coordinated with licensed local contractors','Dedicated property website','Printed brochures and neighborhood mailers'] },
+        items: ['Professional staging included','Pre-listing home inspection','Deep clean before photos','Dedicated property website','Printed brochures and neighborhood mailers'] },
     ];
     const tiers = tierBase.map((t, i) => { const hi = i === 1; return { ...t, inc: t.inc || '', incDisplay: t.inc ? 'flex' : 'none', incBg: hi ? 'rgba(168,134,79,.12)' : 'rgba(255,255,255,.08)',
       bg: hi ? '#FBFAF7' : 'transparent', fg: hi ? '#0A0A0A' : '#FFFFFF', border: hi ? '#FBFAF7' : 'rgba(255,255,255,.28)',
