@@ -744,11 +744,11 @@ class Component extends DCLogic {
     ];
     const tierBase = [
       { name: 'Essential', tag: '', rate: '1.5%', pct: 1.5, blurb: 'A clean, professional launch for homes that show well on their own.',
-        items: ['Professional photography','Listed on the MLS','Syndicated to Zillow, Redfin, Realtor.com and other major sites','Pricing analysis from recent neighborhood sales','Yard sign, lockbox, and showing coordination','Offer negotiation and contract-to-close management'] },
+        items: ['Professional photography','Listed on the MLS','Syndicated to Zillow, Redfin, Realtor.com and other major sites','Pricing analysis from recent neighborhood sales','Yard sign, lockbox, and showing coordination'] },
       { name: 'Signature', tag: 'Recommended', rate: '2%', pct: 2, inc: 'Includes everything in Essential, plus:', blurb: 'Everything in Essential, plus the video and advertising that gets a listing seen.',
         items: ['Drone aerial video and photos','Cinematic walkthrough video','3D virtual tour and floor plan','Social media ad campaign','Hosted open houses'] },
       { name: 'Premier', tag: 'Full service', rate: '3%', pct: 3, inc: 'Includes everything in Signature, plus:', blurb: 'Everything in Signature, plus we prepare the home so it sells at its best.',
-        items: ['Professional staging included','Pre-listing home inspection','Deep clean before photos','Dedicated property website','Printed brochures and neighborhood mailers'] },
+        items: ['Professional staging included','Pre-listing home inspection','Deep clean before photos','Dedicated property website'] },
     ];
     const tiers = tierBase.map((t, i) => { const hi = i === 1; return { ...t, inc: t.inc || '', incDisplay: t.inc ? 'flex' : 'none', incBg: hi ? 'rgba(168,134,79,.12)' : 'rgba(255,255,255,.08)',
       bg: hi ? '#FBFAF7' : 'transparent', fg: hi ? '#0A0A0A' : '#FFFFFF', border: hi ? '#FBFAF7' : 'rgba(255,255,255,.28)',
