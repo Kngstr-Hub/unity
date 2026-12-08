@@ -1237,14 +1237,6 @@
 "的房屋为例",
 ""
 ],
-"Everything above 1.75% goes back to you.": [
-"超出 1.75% 的部分全部返还给您。",
-"Todo lo que supere el 1.75% regresa a usted."
-],
-"Our fee for representing a buyer is 1.75% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.": [
-"我们代理买家的费用为成交价的 1.75%。买方经纪人佣金超出这部分的金额，将在过户时以抵扣的形式全部返还给您。",
-"Nuestra tarifa por representar a un comprador es el 1.75% del precio de compra. Todo lo que la comisión del agente del comprador pague por encima de eso regresa a usted como crédito al cierre."
-],
 "Includes everything in Essential, plus:": [
 "包含基础版的全部服务，另加：",
 "Incluye todo lo de Esencial, más:"
@@ -1252,6 +1244,14 @@
 "Includes everything in Signature, plus:": [
 "包含精选版的全部服务，另加：",
 "Incluye todo lo de Signature, más:"
+],
+"Everything above 1.5% goes back to you.": [
+"超出 1.5% 的部分全部返还给您。",
+"Todo lo que supere el 1.5% regresa a usted."
+],
+"Our fee for representing a buyer is 1.5% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.": [
+"我们代理买家的费用为成交价的 1.5%。买方经纪人佣金超出这部分的金额，将在过户时以抵扣的形式全部返还给您。",
+"Nuestra tarifa por representar a un comprador es el 1.5% del precio de compra. Todo lo que la comisión del agente del comprador pague por encima de eso regresa a usted como crédito al cierre."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
