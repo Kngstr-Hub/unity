@@ -673,10 +673,6 @@
 "管理",
 "de Propiedades"
 ],
-"Mandarin-language marketing on WeChat and Xiaohongshu": [
-"在微信和小红书上进行中文营销",
-"Marketing en mandarín en WeChat y Xiaohongshu"
-],
 "Market-rate pricing, professional listings, showings, and thorough screening to place reliable, long-term tenants fast.": [
 "按市场价定价、专业房源展示、带看和严格筛选，快速找到可靠的长期租客。",
 "Precio de mercado, anuncios profesionales, visitas y una evaluación rigurosa para colocar rápido a inquilinos confiables y de largo plazo."
@@ -760,10 +756,6 @@
 "Owners, tenants, and vendors always know what's happening and what comes next.": [
 "业主、租客和供应商随时了解进展和下一步安排。",
 "Propietarios, inquilinos y proveedores siempre saben qué está pasando y qué sigue."
-],
-"Paid social media ad campaign": [
-"付费社交媒体广告投放",
-"Campaña de anuncios pagados en redes sociales"
 ],
 "Periodic property inspections": [
 "定期房屋检查",
@@ -1085,10 +1077,6 @@
 "换租与翻新",
 "Cambios de inquilino y renovaciones"
 ],
-"Twilight photography": [
-"黄昏摄影",
-"Fotografía al atardecer"
-],
 "Unity Group — Real Estate, Property Management & Construction in San Diego": [
 "Unity Group — 圣地亚哥房地产、物业管理与建筑",
 "Unity Group — Bienes Raíces, Administración de Propiedades y Construcción en San Diego"
@@ -1252,6 +1240,10 @@
 "Our fee for representing a buyer is 1.5% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.": [
 "我们代理买家的费用为成交价的 1.5%。买方经纪人佣金超出这部分的金额，将在过户时以抵扣的形式全部返还给您。",
 "Nuestra tarifa por representar a un comprador es el 1.5% del precio de compra. Todo lo que la comisión del agente del comprador pague por encima de eso regresa a usted como crédito al cierre."
+],
+"Social media ad campaign": [
+"社交媒体广告投放",
+"Campaña de anuncios en redes sociales"
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
