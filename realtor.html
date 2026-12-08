@@ -348,12 +348,12 @@ input,select,textarea{font-family:inherit}
             <span style="font-size:14px;color:{{ t.muted }}">listing fee</span>
           </div>
           <p style="margin:0;font-size:15px;line-height:1.55;color:{{ t.muted }}">{{ t.blurb }}</p>
+          <div style="display:{{ t.incDisplay }};align-items:center;gap:12px;padding:12px 14px;font-size:15px;line-height:1.4;font-weight:600;background:{{ t.incBg }};border-left:3px solid {{ t.accent }}"><span aria-hidden="true" style="color:{{ t.accent }};font-weight:700">✓</span><span>{{ t.inc }}</span></div>
           <ul style="list-style:none;margin:0;padding:0;display:grid;gap:0">
             <sc-for list="{{ t.items }}" as="it" hint-placeholder-count="6">
               <li style="display:flex;gap:12px;padding:11px 0;border-top:1px solid {{ t.rule }};font-size:15px;line-height:1.45"><span style="font-weight:700;color:{{ t.accent }}">—</span><span>{{ it }}</span></li>
             </sc-for>
           </ul>
-          <div style="margin-top:auto;padding-top:14px;border-top:1px solid {{ t.rule }};font-size:14px;color:{{ t.muted }}">{{ t.example }}</div>
         </div>
       </sc-for>
     </div>
@@ -745,12 +745,12 @@ class Component extends DCLogic {
     const tierBase = [
       { name: 'Essential', tag: '', rate: '1.5%', pct: 1.5, blurb: 'A clean, professional launch for homes that show well on their own.',
         items: ['Professional photography','Listed on the MLS','Syndicated to Zillow, Redfin, Realtor.com and other major sites','Pricing analysis from recent neighborhood sales','Yard sign, lockbox, and showing coordination','Offer negotiation and contract-to-close management'] },
-      { name: 'Signature', tag: 'Recommended', rate: '2%', pct: 2, blurb: 'Everything in Essential, plus the video and advertising that gets a listing seen.',
+      { name: 'Signature', tag: 'Recommended', rate: '2%', pct: 2, inc: 'Includes everything in Essential, plus:', blurb: 'Everything in Essential, plus the video and advertising that gets a listing seen.',
         items: ['Drone aerial video and photos','Cinematic walkthrough video','3D virtual tour and floor plan','Twilight photography','Paid social media ad campaign','Hosted open houses','Mandarin-language marketing on WeChat and Xiaohongshu'] },
-      { name: 'Premier', tag: 'Full service', rate: '3%', pct: 3, blurb: 'Everything in Signature, plus we prepare the home so it sells at its best.',
+      { name: 'Premier', tag: 'Full service', rate: '3%', pct: 3, inc: 'Includes everything in Signature, plus:', blurb: 'Everything in Signature, plus we prepare the home so it sells at its best.',
         items: ['Professional staging included','Pre-listing home inspection','Deep clean before photos','Repair and prep work coordinated with licensed local contractors','Dedicated property website','Printed brochures and neighborhood mailers'] },
     ];
-    const tiers = tierBase.map((t, i) => { const hi = i === 1; return { ...t,
+    const tiers = tierBase.map((t, i) => { const hi = i === 1; return { ...t, inc: t.inc || '', incDisplay: t.inc ? 'flex' : 'none', incBg: hi ? 'rgba(168,134,79,.12)' : 'rgba(255,255,255,.08)',
       bg: hi ? '#FBFAF7' : 'transparent', fg: hi ? '#0A0A0A' : '#FFFFFF', border: hi ? '#FBFAF7' : 'rgba(255,255,255,.28)',
       accent: hi ? '#A8864F' : '#C9A96A', muted: hi ? '#3A4756' : '#D3D9CF', rule: hi ? 'rgba(10,23,38,.12)' : 'rgba(255,255,255,.16)',
       example: money(exPrice * t.pct / 100) + ' on a ' + money(exPrice) + ' sale' }; });
