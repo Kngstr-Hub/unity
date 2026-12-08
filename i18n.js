@@ -1,13 +1,34 @@
 /* Unity Group site translations: English (source), Simplified Chinese, Spanish. */
 (function () {
   var D = {
-"Property Management, Buy & Sell, and Construction across San Diego County.": ["在圣地亚哥县提供物业管理、买房与卖房以及建筑服务。", "Administración de Propiedades, Compra y Venta, y Construcción en todo el condado de San Diego."],
-"UnityGroup - Property Management": ["UnityGroup - 物业管理", "UnityGroup - Administración de Propiedades"],
-"UnityGroup - Buy & Sell": ["UnityGroup - 买房与卖房", "UnityGroup - Compra y Venta"],
-"UnityGroup - Construction": ["UnityGroup - 建筑", "UnityGroup - Construcción"],
-"© 2026 UnityGroup | Real Estate": ["© 2026 UnityGroup | 房地产", "© 2026 UnityGroup | Bienes Raíces"],
-"Click above to preview now": ["点击上方立即预览", "Haga clic arriba para ver la vista previa"],
-"Available today": ["现已开放", "Disponible hoy"],
+"Property Management, Buy & Sell, and Construction across San Diego County.": [
+"在圣地亚哥县提供物业管理、买房与卖房以及建筑服务。",
+"Administración de Propiedades, Compra y Venta, y Construcción en todo el condado de San Diego."
+],
+"UnityGroup - Property Management": [
+"UnityGroup - 物业管理",
+"UnityGroup - Administración de Propiedades"
+],
+"UnityGroup - Buy & Sell": [
+"UnityGroup - 买房与卖房",
+"UnityGroup - Compra y Venta"
+],
+"UnityGroup - Construction": [
+"UnityGroup - 建筑",
+"UnityGroup - Construcción"
+],
+"© 2026 UnityGroup | Real Estate": [
+"© 2026 UnityGroup | 房地产",
+"© 2026 UnityGroup | Bienes Raíces"
+],
+"Click above to preview now": [
+"点击上方立即预览",
+"Haga clic arriba para ver la vista previa"
+],
+"Available today": [
+"现已开放",
+"Disponible hoy"
+],
 "1–2 months": [
 "1–2 个月",
 "1–2 meses"
@@ -200,7 +221,10 @@
 "买方经纪人佣金",
 "Comisión del agente del comprador"
 ],
-"Buyers get showings and offers. Sellers get their selected package service and their home sold.": ["买家开始看房和出价。卖家获得所选套餐的服务，房屋顺利售出。", "Los compradores reciben visitas y ofertas. Los vendedores reciben el servicio del paquete que eligieron y venden su casa."],
+"Buyers get showings and offers. Sellers get their selected package service and their home sold.": [
+"买家开始看房和出价。卖家获得所选套餐的服务，房屋顺利售出。",
+"Los compradores reciben visitas y ofertas. Los vendedores reciben el servicio del paquete que eligieron y venden su casa."
+],
 "Buyers see the rebate on the Closing Disclosure. Sellers pay the fee they chose, nothing added.": [
 "买家可在过户结算单 (Closing Disclosure) 上看到返佣。卖家只支付所选套餐的费用，没有任何附加费。",
 "Los compradores ven el reembolso en la Divulgación de Cierre (Closing Disclosure). Los vendedores pagan la tarifa que eligieron, sin cargos adicionales."
@@ -713,10 +737,6 @@
 "我们在 Clairemont 的双拼房不到两周就租出去了，月度报表是我们见过最清楚的。",
 "Nuestro dúplex en Clairemont se rentó en menos de dos semanas, y los estados mensuales son los más claros que hemos tenido."
 ],
-"Our fee for representing a buyer is 1.25% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing, up to 1.5% of the price.": [
-"我们代理买家的费用为成交价的 1.25%。买方经纪人佣金超出这部分的金额，将在过户时以抵扣的形式返还给您，最高为成交价的 1.5%。",
-"Nuestra tarifa por representar a un comprador es el 1.25% del precio de compra. Lo que la comisión del agente del comprador pague por encima de eso regresa a usted como crédito al cierre, hasta el 1.5% del precio."
-],
 "Our services": [
 "我们的服务",
 "Nuestros servicios"
@@ -1093,10 +1113,6 @@
 "Unity 由 Kevin Kang 创立。他是加州持牌房地产经纪人，在圣地亚哥州立大学学习金融与房地产。Kevin 管理着全县 90 多套出租单元，并以投资人的眼光看待每一处房产：现金流、房屋状况和长期价值。",
 "Unity fue fundada por Kevin Kang, agente inmobiliario con licencia de California que estudia Finanzas y Bienes Raíces en San Diego State. Kevin supervisa más de 90 unidades de renta en el condado y aporta una visión de inversionista a cada propiedad: flujo de efectivo, condición y valor a largo plazo."
 ],
-"Up to 1.5% of the purchase price back to you.": [
-"最高可返还成交价的 1.5%。",
-"Hasta el 1.5% del precio de compra de regreso para usted."
-],
 "Upgrade recommendations tied to rent lift": [
 "与租金提升挂钩的升级建议",
 "Recomendaciones de mejoras ligadas al aumento de renta"
@@ -1220,6 +1236,14 @@
 "home": [
 "的房屋为例",
 ""
+],
+"Everything above 1.75% goes back to you.": [
+"超出 1.75% 的部分全部返还给您。",
+"Todo lo que supere el 1.75% regresa a usted."
+],
+"Our fee for representing a buyer is 1.75% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.": [
+"我们代理买家的费用为成交价的 1.75%。买方经纪人佣金超出这部分的金额，将在过户时以抵扣的形式全部返还给您。",
+"Nuestra tarifa por representar a un comprador es el 1.75% del precio de compra. Todo lo que la comisión del agente del comprador pague por encima de eso regresa a usted como crédito al cierre."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';

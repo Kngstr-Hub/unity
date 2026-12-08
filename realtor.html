@@ -307,8 +307,8 @@ input,select,textarea{font-family:inherit}
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 72px;align-items:start">
       <div style="display:grid;gap:18px;align-content:start">
         <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#A8864F;font-weight:600">For buyers</div>
-        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">Up to 1.5% of the purchase price back to you.</h2>
-        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:520px">Our fee for representing a buyer is 1.25% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing, up to 1.5% of the price.</p>
+        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">Everything above 1.75% goes back to you.</h2>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:520px">Our fee for representing a buyer is 1.75% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.</p>
         <ul style="list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0">
           <sc-for list="{{ buyerPoints }}" as="b" hint-placeholder-count="4">
             <li style="display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(10,23,38,.1);font-size:16px;line-height:1.5"><span style="color:#0A0A0A;font-weight:700">—</span><span>{{ b }}</span></li>
@@ -733,8 +733,8 @@ class Component extends DCLogic {
     ];
     const exPrice = 1350000;
     const money = n => '$' + Math.round(n).toLocaleString('en-US');
-    const rebateRows = [2.75, 2.5, 2.0].map(c => { const back = Math.min(Math.max(c - 1.25, 0), 1.5); return {
-      comm: String(c) + '% (' + money(exPrice * c / 100) + ')', keep: '1.25% (' + money(exPrice * 0.0125) + ')',
+    const rebateRows = [2.75, 2.5, 2.0].map(c => { const back = Math.max(c - 1.75, 0); return {
+      comm: String(c) + '% (' + money(exPrice * c / 100) + ')', keep: '1.75% (' + money(exPrice * 0.0175) + ')',
       back: money(exPrice * back / 100) }; });
     const buyerPoints = [
       'Full buyer representation: search, showings, offers, negotiation, and escrow',
