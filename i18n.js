@@ -1177,53 +1177,9 @@
 "买房，有整个团队为您护航。卖房，套餐由您自选。",
 "Compre con todo un equipo de su lado. Venda con el paquete que usted elija."
 ],
-"Buyers get one point of contact and a vetted local team for every step of the purchase. Sellers pick a listing package and know the fee before signing anything.": [
-"买家只需对接一位经纪人，购房每一步都有经过筛选的本地专业团队支持。卖家选择上市套餐，签约前就清楚费用。",
-"Los compradores tienen un solo punto de contacto y un equipo local verificado para cada paso de la compra. Los vendedores eligen un paquete y conocen la tarifa antes de firmar."
-],
-"One agent. A whole team behind your purchase.": [
-"一位经纪人，背后是为您购房服务的整个团队。",
-"Un agente. Todo un equipo detrás de su compra."
-],
-"Buying a home takes more than an agent. We connect you with trusted local professionals at every step, so you never have to wonder who to call.": [
-"买房不只需要一位经纪人。每一步我们都为您对接值得信赖的本地专业人士，您不必再为该找谁而发愁。",
-"Comprar una casa requiere más que un agente. Le conectamos con profesionales locales de confianza en cada paso, para que nunca tenga que preguntarse a quién llamar."
-],
-"Lenders: loan officers who answer the phone and close on time": [
-"贷款机构：有问必答、按时放款的贷款专员",
-"Prestamistas: oficiales de préstamo que contestan el teléfono y cierran a tiempo"
-],
-"Insurance: a broker who shops multiple carriers for your home": [
-"保险：为您的房屋比较多家保险公司的保险经纪人",
-"Seguros: un corredor que compara varias aseguradoras para su casa"
-],
-"Inspectors: trusted inspectors, scheduled fast inside your contingency window": [
-"验房师：值得信赖的验房师，在您的验房期限内快速安排",
-"Inspectores: inspectores de confianza, agendados rápido dentro de su periodo de contingencia"
-],
-"Contractors: repair and remodel estimates before you commit": [
-"承包商：在您做决定之前提供维修和装修估价",
-"Contratistas: estimados de reparación y remodelación antes de que se comprometa"
-],
-"Property management: guidance if you plan to rent the home out, with full service coming in 2027": [
-"物业管理：如果您打算出租房屋，我们提供指导，全方位服务将于 2027 年推出",
-"Administración de propiedades: orientación si planea rentar la casa, con servicio completo a partir de 2027"
-],
-"Your team": [
-"您的团队",
-"Su equipo"
-],
-"From first tour to after closing": [
-"从第一次看房到过户之后",
-"Desde la primera visita hasta después del cierre"
-],
 "Before you offer": [
 "出价之前",
 "Antes de ofertar"
-],
-"Pre-approval introductions and a contractor's read on repair costs.": [
-"为您引荐贷款预批，并请承包商评估维修成本。",
-"Presentaciones para su preaprobación y la opinión de un contratista sobre los costos de reparación."
 ],
 "In escrow": [
 "过户期间",
@@ -1237,14 +1193,6 @@
 "过户之后",
 "Después del cierre"
 ],
-"Contractor referrals for the work you want done, and rental guidance if you need it.": [
-"为您想做的工程推荐承包商，如有需要还提供出租方面的指导。",
-"Referencias de contratistas para el trabajo que quiera hacer y orientación de renta si la necesita."
-],
-"You always choose your own providers. We receive no referral fees from lenders, insurers, inspectors, or contractors. Your buyer representation fee is agreed in writing before we tour homes.": [
-"服务提供方始终由您自行选择。我们不向贷款机构、保险公司、验房师或承包商收取任何介绍费。买方代理费用会在看房之前以书面形式约定。",
-"Usted siempre elige a sus propios proveedores. No recibimos comisiones por referencia de prestamistas, aseguradoras, inspectores ni contratistas. Su tarifa de representación como comprador se acuerda por escrito antes de visitar casas."
-],
 "Your representation terms or listing package and fee are put in writing before any work starts.": [
 "开始任何工作之前，您的代理条款或上市套餐及费用都会写入书面协议。",
 "Sus términos de representación o paquete de venta y la tarifa se ponen por escrito antes de empezar cualquier trabajo."
@@ -1256,6 +1204,66 @@
 "A full team behind every buyer, and listing packages with the fee published up front.": [
 "每位买家背后都有完整团队，卖家上市套餐费用公开透明。",
 "Un equipo completo detrás de cada comprador y paquetes de venta con la tarifa publicada por adelantado."
+],
+"Buyers get one company for buying, building, and managing, with a commission that is always negotiable. Sellers pick a listing package and know the fee before signing anything.": [
+"买家只需一家公司，买房、建造、管理全程覆盖，佣金始终可以协商。卖家选择上市套餐，签约前就清楚费用。",
+"Los compradores tienen una sola empresa para comprar, construir y administrar, con una comisión siempre negociable. Los vendedores eligen un paquete y conocen la tarifa antes de firmar."
+],
+"One company for buying, building, and managing.": [
+"一家公司，买房、建造、管理一站式服务。",
+"Una sola empresa para comprar, construir y administrar."
+],
+"Most agents hand you the keys and move on. Unity Group is built to stay with your home: we help you buy it today, and from 2027 our own construction and property management services can help you improve it and rent it out.": [
+"大多数经纪人交完钥匙就离开了。Unity Group 的定位是长期陪伴您的房产：今天我们帮您买房，从 2027 年起，我们自己的建筑和物业管理服务还能帮您改善房屋并出租。",
+"La mayoría de los agentes entregan las llaves y se van. Unity Group está hecho para seguir con su casa: hoy le ayudamos a comprarla y, a partir de 2027, nuestros propios servicios de construcción y administración de propiedades podrán ayudarle a mejorarla y rentarla."
+],
+"Buy: full representation from your first tour to closing day": [
+"买房：从第一次看房到过户当天的全程代理",
+"Comprar: representación completa desde la primera visita hasta el día del cierre"
+],
+"Build: construction and remodeling from the same company, coming 2027": [
+"建造：同一家公司提供建筑与装修服务，2027 年推出",
+"Construir: construcción y remodelación de la misma empresa, a partir de 2027"
+],
+"Manage: property management for owners who rent, coming 2027": [
+"管理：为出租房业主提供物业管理，2027 年推出",
+"Administrar: administración de propiedades para quienes rentan, a partir de 2027"
+],
+"Trusted lenders, insurance brokers, and inspectors at every step": [
+"每一步都有值得信赖的贷款机构、保险经纪人和验房师",
+"Prestamistas, corredores de seguros e inspectores de confianza en cada paso"
+],
+"Commission is negotiable, and agreed with you in writing before we tour homes": [
+"佣金可以协商，并在看房之前与您书面约定",
+"La comisión es negociable y se acuerda con usted por escrito antes de visitar casas"
+],
+"Commission": [
+"佣金",
+"Comisión"
+],
+"Always negotiable.": [
+"始终可以协商。",
+"Siempre negociable."
+],
+"Real estate commissions are not set by law. We talk through our buyer representation fee openly and agree on it with you in writing before we tour homes.": [
+"房地产佣金并非法律规定。我们会坦诚地与您讨论买方代理费用，并在看房之前与您书面约定。",
+"Las comisiones inmobiliarias no están fijadas por ley. Hablamos abiertamente de nuestra tarifa de representación del comprador y la acordamos con usted por escrito antes de visitar casas."
+],
+"One company, every stage": [
+"一家公司，覆盖每个阶段",
+"Una empresa, cada etapa"
+],
+"You always choose your own providers. Construction and property management services are planned for 2027 and are not yet offered.": [
+"服务提供方始终由您自行选择。建筑和物业管理服务计划于 2027 年推出，目前尚未提供。",
+"Usted siempre elige a sus propios proveedores. Los servicios de construcción y administración de propiedades están previstos para 2027 y aún no se ofrecen."
+],
+"We find the home, run the numbers, and line up your financing.": [
+"我们为您找房、核算数字，并安排好贷款。",
+"Encontramos la casa, hacemos los números y preparamos su financiamiento."
+],
+"Remodel it, add to it, or rent it out with the same company, starting 2027.": [
+"从 2027 年起，装修、加建或出租，都可以交给同一家公司。",
+"Remodélela, amplíela o réntela con la misma empresa, a partir de 2027."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';

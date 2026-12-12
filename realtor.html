@@ -295,7 +295,7 @@ input,select,textarea{font-family:inherit}
   <section data-screen-label="Buy and Sell" style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px) 40px">
     <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#5B6878;font-weight:500;margin-bottom:22px">Buy &amp; Sell</div>
     <h1 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;margin:0 0 26px;max-width:960px;text-wrap:balance">Buy with a full team behind you. Sell with a package you choose.</h1>
-    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:680px;margin:0 0 30px">Buyers get one point of contact and a vetted local team for every step of the purchase. Sellers pick a listing package and know the fee before signing anything.</p>
+    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:680px;margin:0 0 30px">Buyers get one company for buying, building, and managing, with a commission that is always negotiable. Sellers pick a listing package and know the fee before signing anything.</p>
     <div style="display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center">
       <button onClick="{{ toInterest }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:13px 26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">Join the interest list</button>
       <a href="tel:8583378615" style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:#0A0A0A">858-337-8615</a>
@@ -307,8 +307,8 @@ input,select,textarea{font-family:inherit}
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 72px;align-items:start">
       <div style="display:grid;gap:18px;align-content:start">
         <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#A8864F;font-weight:600">For buyers</div>
-        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">One agent. A whole team behind your purchase.</h2>
-        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:520px">Buying a home takes more than an agent. We connect you with trusted local professionals at every step, so you never have to wonder who to call.</p>
+        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">One company for buying, building, and managing.</h2>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:520px">Most agents hand you the keys and move on. Unity Group is built to stay with your home: we help you buy it today, and from 2027 our own construction and property management services can help you improve it and rent it out.</p>
         <ul style="list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0">
           <sc-for list="{{ buyerPoints }}" as="b" hint-placeholder-count="5">
             <li style="display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(10,23,38,.1);font-size:16px;line-height:1.5"><span style="color:#0A0A0A;font-weight:700">—</span><span>{{ b }}</span></li>
@@ -316,16 +316,18 @@ input,select,textarea{font-family:inherit}
         </ul>
       </div>
       <div style="background:#F4F0EA;padding:clamp(24px,3vw,36px);display:grid;gap:18px">
-        <div style="display:grid;gap:6px">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5B6878;font-weight:600">Your team</span>
-          <span style="font-family:'Roboto',sans-serif;font-weight:300;font-size:22px;line-height:1.25">From first tour to after closing</span>
+        <div style="display:grid;gap:10px">
+          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#A8864F;font-weight:600">Commission</span>
+          <span style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.6vw,34px);line-height:1.15">Always negotiable.</span>
+          <span style="font-size:16px;line-height:1.6;color:#3A4756">Real estate commissions are not set by law. We talk through our buyer representation fee openly and agree on it with you in writing before we tour homes.</span>
         </div>
         <div style="display:grid;gap:0;border-top:1px solid rgba(10,23,38,.3)">
+          <span style="padding:16px 0 4px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5B6878;font-weight:600">One company, every stage</span>
           <sc-for list="{{ buyerStages }}" as="r" hint-placeholder-count="3">
-            <div style="display:grid;gap:6px;padding:16px 0;border-bottom:1px solid rgba(10,23,38,.12)"><span style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A8864F;font-weight:600">{{ r.when }}</span><span style="font-size:16px;line-height:1.5">{{ r.what }}</span></div>
+            <div style="display:grid;gap:6px;padding:14px 0;border-bottom:1px solid rgba(10,23,38,.12)"><span style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A8864F;font-weight:600">{{ r.when }}</span><span style="font-size:16px;line-height:1.5">{{ r.what }}</span></div>
           </sc-for>
         </div>
-        <p style="margin:0;font-size:13px;line-height:1.6;color:#5B6878">You always choose your own providers. We receive no referral fees from lenders, insurers, inspectors, or contractors. Your buyer representation fee is agreed in writing before we tour homes.</p>
+        <p style="margin:0;font-size:13px;line-height:1.6;color:#5B6878">You always choose your own providers. Construction and property management services are planned for 2027 and are not yet offered.</p>
       </div>
     </div>
   </section>
@@ -732,13 +734,13 @@ class Component extends DCLogic {
     ];
     const exPrice = 1350000;
     const money = n => '$' + Math.round(n).toLocaleString('en-US');
-    const buyerStages = [{ when: 'Before you offer', what: 'Pre-approval introductions and a contractor\'s read on repair costs.' }, { when: 'In escrow', what: 'Inspections booked, insurance quoted, and your loan kept on schedule.' }, { when: 'After closing', what: 'Contractor referrals for the work you want done, and rental guidance if you need it.' }];
+    const buyerStages = [{ when: 'Before you offer', what: 'We find the home, run the numbers, and line up your financing.' }, { when: 'In escrow', what: 'Inspections booked, insurance quoted, and your loan kept on schedule.' }, { when: 'After closing', what: 'Remodel it, add to it, or rent it out with the same company, starting 2027.' }];
     const buyerPoints = [
-      'Lenders: loan officers who answer the phone and close on time',
-      'Insurance: a broker who shops multiple carriers for your home',
-      'Inspectors: trusted inspectors, scheduled fast inside your contingency window',
-      'Contractors: repair and remodel estimates before you commit',
-      'Property management: guidance if you plan to rent the home out, with full service coming in 2027',
+      'Buy: full representation from your first tour to closing day',
+      'Build: construction and remodeling from the same company, coming 2027',
+      'Manage: property management for owners who rent, coming 2027',
+      'Trusted lenders, insurance brokers, and inspectors at every step',
+      'Commission is negotiable, and agreed with you in writing before we tour homes',
     ];
     const tierBase = [
       { name: 'Essential', tag: '', rate: '1.5%', pct: 1.5, blurb: 'A clean, professional launch for homes that show well on their own.',
