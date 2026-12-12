@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UnityGroup | Real Estate">
 <meta property="og:title" content="Buy &amp; Sell — Unity Group San Diego">
-<meta property="og:description" content="Buyer rebates at closing and listing packages with the fee published up front.">
+<meta property="og:description" content="A full team behind every buyer, and listing packages with the fee published up front.">
 <meta property="og:url" content="https://unitygroupsd.com/realtor.html">
 <meta property="og:image" content="https://unitygroupsd.com/assets/og-logo.png">
 <meta property="og:image:width" content="1200">
@@ -294,8 +294,8 @@ input,select,textarea{font-family:inherit}
 <sc-if value="{{ isRealtor }}" hint-placeholder-val="{{ false }}">
   <section data-screen-label="Buy and Sell" style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px) 40px">
     <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#5B6878;font-weight:500;margin-bottom:22px">Buy &amp; Sell</div>
-    <h1 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;margin:0 0 26px;max-width:960px;text-wrap:balance">Buy a home and get paid at closing. Sell one and choose what you pay for.</h1>
-    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:680px;margin:0 0 30px">Real estate commissions are negotiable, so we publish ours. Buyers get a share of our commission back. Sellers pick a listing package and know the fee before signing anything.</p>
+    <h1 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;margin:0 0 26px;max-width:960px;text-wrap:balance">Buy with a full team behind you. Sell with a package you choose.</h1>
+    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:680px;margin:0 0 30px">Buyers get one point of contact and a vetted local team for every step of the purchase. Sellers pick a listing package and know the fee before signing anything.</p>
     <div style="display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center">
       <button onClick="{{ toInterest }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:13px 26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">Join the interest list</button>
       <a href="tel:8583378615" style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:#0A0A0A">858-337-8615</a>
@@ -307,26 +307,25 @@ input,select,textarea{font-family:inherit}
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 72px;align-items:start">
       <div style="display:grid;gap:18px;align-content:start">
         <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#A8864F;font-weight:600">For buyers</div>
-        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">Everything above 1.5% goes back to you.</h2>
-        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:520px">Our fee for representing a buyer is 1.5% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.</p>
+        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">One agent. A whole team behind your purchase.</h2>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:520px">Buying a home takes more than an agent. We connect you with trusted local professionals at every step, so you never have to wonder who to call.</p>
         <ul style="list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0">
-          <sc-for list="{{ buyerPoints }}" as="b" hint-placeholder-count="4">
+          <sc-for list="{{ buyerPoints }}" as="b" hint-placeholder-count="5">
             <li style="display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(10,23,38,.1);font-size:16px;line-height:1.5"><span style="color:#0A0A0A;font-weight:700">—</span><span>{{ b }}</span></li>
           </sc-for>
         </ul>
       </div>
       <div style="background:#F4F0EA;padding:clamp(24px,3vw,36px);display:grid;gap:18px">
         <div style="display:grid;gap:6px">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5B6878;font-weight:600">Example</span>
-          <span style="font-family:'Roboto',sans-serif;font-weight:300;font-size:22px;line-height:1.25">On a {{ examplePrice }} home</span>
+          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5B6878;font-weight:600">Your team</span>
+          <span style="font-family:'Roboto',sans-serif;font-weight:300;font-size:22px;line-height:1.25">From first tour to after closing</span>
         </div>
-        <div style="display:grid;gap:0">
-          <div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;padding:10px 0;border-bottom:1px solid rgba(10,23,38,.3);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5B6878;font-weight:600"><span>Buyer-agent commission</span><span>We keep</span><span style="text-align:right">You get back</span></div>
-          <sc-for list="{{ rebateRows }}" as="r" hint-placeholder-count="3">
-            <div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;padding:15px 0;border-bottom:1px solid rgba(10,23,38,.12);font-size:16px;align-items:baseline"><span>{{ r.comm }}</span><span style="color:#3A4756">{{ r.keep }}</span><span style="text-align:right;font-weight:700">{{ r.back }}</span></div>
+        <div style="display:grid;gap:0;border-top:1px solid rgba(10,23,38,.3)">
+          <sc-for list="{{ buyerStages }}" as="r" hint-placeholder-count="3">
+            <div style="display:grid;gap:6px;padding:16px 0;border-bottom:1px solid rgba(10,23,38,.12)"><span style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A8864F;font-weight:600">{{ r.when }}</span><span style="font-size:16px;line-height:1.5">{{ r.what }}</span></div>
           </sc-for>
         </div>
-        <p style="margin:0;font-size:13px;line-height:1.6;color:#5B6878">The rebate is a credit at closing, shown on your Closing Disclosure. It is subject to lender approval and loan program limits, and the amount depends on the commission paid in your transaction.</p>
+        <p style="margin:0;font-size:13px;line-height:1.6;color:#5B6878">You always choose your own providers. We receive no referral fees from lenders, insurers, inspectors, or contractors. Your buyer representation fee is agreed in writing before we tour homes.</p>
       </div>
     </div>
   </section>
@@ -733,14 +732,13 @@ class Component extends DCLogic {
     ];
     const exPrice = 1350000;
     const money = n => '$' + Math.round(n).toLocaleString('en-US');
-    const rebateRows = [2.5, 2.25, 2.0].map(c => { const back = Math.max(c - 1.5, 0); return {
-      comm: String(c) + '% (' + money(exPrice * c / 100) + ')', keep: '1.5% (' + money(exPrice * 0.015) + ')',
-      back: money(exPrice * back / 100) }; });
+    const buyerStages = [{ when: 'Before you offer', what: 'Pre-approval introductions and a contractor\'s read on repair costs.' }, { when: 'In escrow', what: 'Inspections booked, insurance quoted, and your loan kept on schedule.' }, { when: 'After closing', what: 'Contractor referrals for the work you want done, and rental guidance if you need it.' }];
     const buyerPoints = [
-      'Full buyer representation: search, showings, offers, negotiation, and escrow',
-      'Rebate credited through escrow at closing, not a coupon or a gift card',
-      'Use it toward closing costs, prepaid items, or a rate buydown where your lender allows',
-      'The rebate terms are written into your buyer representation agreement up front',
+      'Lenders: loan officers who answer the phone and close on time',
+      'Insurance: a broker who shops multiple carriers for your home',
+      'Inspectors: trusted inspectors, scheduled fast inside your contingency window',
+      'Contractors: repair and remodel estimates before you commit',
+      'Property management: guidance if you plan to rent the home out, with full service coming in 2027',
     ];
     const tierBase = [
       { name: 'Essential', tag: '', rate: '1.5%', pct: 1.5, blurb: 'A clean, professional launch for homes that show well on their own.',
@@ -757,13 +755,13 @@ class Component extends DCLogic {
     const stagingNote = 'Premier staging covers up to 0.5% of the list price for up to 60 days.';
     const reSteps = [
       { num: '1', title: 'Free consultation', text: 'Tell us what you are buying or selling. We walk through the numbers for your price range.' },
-      { num: '2', title: 'Written agreement', text: 'Your rebate or listing package and fee are put in writing before any work starts.' },
+      { num: '2', title: 'Written agreement', text: 'Your representation terms or listing package and fee are put in writing before any work starts.' },
       { num: '3', title: 'We go to work', text: 'Buyers get showings and offers. Sellers get their selected package service and their home sold.' },
-      { num: '4', title: 'Close', text: 'Buyers see the rebate on the Closing Disclosure. Sellers pay the fee they chose, nothing added.' },
+      { num: '4', title: 'Close', text: 'Buyers get the keys and a team they can keep calling. Sellers pay the fee they chose, nothing added.' },
     ];
     const divCards = [
       { id: 'home', num: '01', soon: true, title: 'Property Management', blurb: 'Full-service management for San Diego rental owners.', img: 'assets/photo-living.png' },
-      { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'Buyer rebates at closing and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
+      { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'A full team behind every buyer, and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
       { id: 'construction', num: '03', soon: true, title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
     ].map(d => ({ ...d, onClick: this.go(d.id), bg: 'url("' + d.img + '")',
       cursor: 'pointer', caption: d.soon ? 'Click above to preview now' : 'Available today', capColor: d.soon ? '#5B6878' : '#0A0A0A', dot: d.soon ? '#B9B2A6' : '#A8864F', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
@@ -806,7 +804,7 @@ class Component extends DCLogic {
       nav, regions, allAreas, services: services.map(ib), steps, proof: proof.map(ib), reviews, filters, faqs, creds, values, fields,
       listings: region === 'All' ? all : all.filter(l => l.region === region),
       showSample: this.props.showSampleLabels ?? true,
-      isRealtor: page === 'realtor', rebateRows, buyerPoints, tiers, stagingNote, reSteps, examplePrice: money(exPrice),
+      isRealtor: page === 'realtor', buyerStages, buyerPoints, tiers, stagingNote, reSteps, examplePrice: money(exPrice),
       submitLead, toInterest, leadSelects, yes: true, leadOpen: !this.state.leadSent, leadSent: !!this.state.leadSent, leadErr: !!this.state.leadErr, leadBtn: this.state.leadBusy ? 'Sending…' : 'Join the interest list',
       footNav, langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',

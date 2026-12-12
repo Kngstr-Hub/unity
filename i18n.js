@@ -205,29 +205,13 @@
 "买房",
 "Comprar una casa"
 ],
-"Buy a home and get paid at closing. Sell one and choose what you pay for.": [
-"买房，过户时拿返佣。卖房，自己选择付费方案。",
-"Compre una casa y reciba dinero al cierre. Venda la suya y elija por qué paga."
-],
 "Buy and sell": [
 "买房并卖房",
 "Comprar y vender"
 ],
-"Buyer rebates at closing and listing packages with the fee published up front.": [
-"过户时买家返佣，卖家上市套餐费用公开透明。",
-"Reembolsos al comprador al cierre y paquetes de venta con la tarifa publicada por adelantado."
-],
-"Buyer-agent commission": [
-"买方经纪人佣金",
-"Comisión del agente del comprador"
-],
 "Buyers get showings and offers. Sellers get their selected package service and their home sold.": [
 "买家开始看房和出价。卖家获得所选套餐的服务，房屋顺利售出。",
 "Los compradores reciben visitas y ofertas. Los vendedores reciben el servicio del paquete que eligieron y venden su casa."
-],
-"Buyers see the rebate on the Closing Disclosure. Sellers pay the fee they chose, nothing added.": [
-"买家可在过户结算单 (Closing Disclosure) 上看到返佣。卖家只支付所选套餐的费用，没有任何附加费。",
-"Los compradores ven el reembolso en la Divulgación de Cierre (Closing Disclosure). Los vendedores pagan la tarifa que eligieron, sin cargos adicionales."
 ],
 "CA DRE #02234144 · Affiliated with Allison James Estates & Homes · Equal Housing Opportunity": [
 "CA DRE #02234144 · 隶属 Allison James Estates & Homes · 平等住房机会",
@@ -437,10 +421,6 @@
 "您的出租房所需的一切，我们全包。",
 "Todo lo que su propiedad de renta necesita, resuelto."
 ],
-"Example": [
-"示例",
-"Ejemplo"
-],
 "Explore areas we serve ⟶": [
 "查看服务区域 ⟶",
 "Explore las zonas que atendemos ⟶"
@@ -493,10 +473,6 @@
 "从第一通电话到第一笔租金。",
 "De la primera llamada al primer cheque de renta."
 ],
-"Full buyer representation: search, showings, offers, negotiation, and escrow": [
-"全程买方代理：找房、看房、出价、谈判和过户",
-"Representación completa del comprador: búsqueda, visitas, ofertas, negociación y cierre"
-],
 "Full name": [
 "姓名",
 "Nombre completo"
@@ -532,10 +508,6 @@
 "Helping San Diego buyers and sellers today. Property management and construction services are coming in 2027.": [
 "目前为圣地亚哥的买家和卖家提供服务。物业管理和建筑服务将于 2027 年推出。",
 "Hoy ayudamos a compradores y vendedores en San Diego. La administración de propiedades y la construcción llegan en 2027."
-],
-"Home": [
-"首页",
-"Inicio"
 ],
 "Homes for lease.": [
 "待租房源。",
@@ -841,14 +813,6 @@
 "房地产 · 圣地亚哥",
 "Bienes Raíces · San Diego"
 ],
-"Real estate commissions are negotiable, so we publish ours. Buyers get a share of our commission back. Sellers pick a listing package and know the fee before signing anything.": [
-"房地产佣金可以协商，所以我们公开自己的收费。买家可获得我们的部分佣金返还。卖家选择上市套餐，签约前就清楚费用。",
-"Las comisiones inmobiliarias son negociables, así que publicamos las nuestras. Los compradores reciben parte de nuestra comisión. Los vendedores eligen un paquete y conocen la tarifa antes de firmar."
-],
-"Rebate credited through escrow at closing, not a coupon or a gift card": [
-"返佣在过户时通过托管公司 (escrow) 抵扣，不是优惠券或礼品卡",
-"Reembolso acreditado a través del escrow al cierre, no un cupón ni una tarjeta de regalo"
-],
 "Recommended": [
 "推荐",
 "Recomendado"
@@ -1057,14 +1021,6 @@
 "UNITY 旗下公司",
 "La familia UNITY"
 ],
-"The rebate is a credit at closing, shown on your Closing Disclosure. It is subject to lender approval and loan program limits, and the amount depends on the commission paid in your transaction.": [
-"返佣是过户时的抵扣额，会显示在您的过户结算单 (Closing Disclosure) 上。返佣须经贷款机构批准并受贷款项目限制，金额取决于您交易中实际支付的佣金。",
-"El reembolso es un crédito al cierre que aparece en su Divulgación de Cierre (Closing Disclosure). Está sujeto a la aprobación del prestamista y a los límites del programa de préstamo, y el monto depende de la comisión pagada en su transacción."
-],
-"The rebate terms are written into your buyer representation agreement up front": [
-"返佣条款事先写入您的买方代理协议",
-"Los términos del reembolso se escriben desde el inicio en su acuerdo de representación del comprador"
-],
 "They managed our turnover and renovation on budget and helped us raise rent to market.": [
 "他们在预算内完成了我们的换租和翻新，并帮我们把租金提到了市场水平。",
 "Administraron nuestro cambio de inquilino y la renovación dentro del presupuesto y nos ayudaron a subir la renta a nivel de mercado."
@@ -1112,10 +1068,6 @@
 "We go to work": [
 "我们开始工作",
 "Nos ponemos a trabajar"
-],
-"We keep": [
-"我们保留",
-"Nos quedamos con"
 ],
 "We know these neighborhoods — the rents they command, the tenants they attract, and the local rules that apply. Don't see yours? If it's in the county, we likely cover it.": [
 "我们熟悉这些社区：租金水平、租客类型以及适用的地方法规。没看到您的社区？只要在本县范围内，我们大多都能覆盖。",
@@ -1185,10 +1137,6 @@
 "您将获得本地租金估价和清晰的定制管理方案。",
 "Recibe un estimado de renta local y una propuesta de administración clara y a la medida."
 ],
-"You get back": [
-"您可拿回",
-"Usted recibe"
-],
 "You set an approval limit. Routine repairs under it are handled promptly; anything above it comes to you first, with bids.": [
 "您设定审批限额。限额以内的日常维修会及时处理；超出限额的会先附上报价交给您决定。",
 "Usted fija un límite de aprobación. Las reparaciones rutinarias por debajo se atienden de inmediato; todo lo que lo supere llega primero a usted, con cotizaciones."
@@ -1196,10 +1144,6 @@
 "You're on the list.": [
 "您已加入名单。",
 "Ya está en la lista."
-],
-"Your rebate or listing package and fee are put in writing before any work starts.": [
-"开始任何工作之前，您的返佣或上市套餐及费用都会写入书面协议。",
-"Su reembolso o paquete de venta y la tarifa se ponen por escrito antes de empezar cualquier trabajo."
 ],
 "e.g. La Jolla": [
 "例如 La Jolla",
@@ -1217,14 +1161,6 @@
 "“把每一处房产当作自己的房产，把每一位业主当作长期伙伴。”",
 "“Tratamos cada propiedad como si fuera nuestra y a cada propietario como un socio a largo plazo.”"
 ],
-"On a": [
-"以",
-"En una casa de"
-],
-"home": [
-"的房屋为例",
-""
-],
 "Includes everything in Essential, plus:": [
 "包含基础版的全部服务，另加：",
 "Incluye todo lo de Esencial, más:"
@@ -1233,17 +1169,93 @@
 "包含精选版的全部服务，另加：",
 "Incluye todo lo de Signature, más:"
 ],
-"Everything above 1.5% goes back to you.": [
-"超出 1.5% 的部分全部返还给您。",
-"Todo lo que supere el 1.5% regresa a usted."
-],
-"Our fee for representing a buyer is 1.5% of the purchase price. Whatever the buyer-agent commission pays above that goes back to you as a credit at closing.": [
-"我们代理买家的费用为成交价的 1.5%。买方经纪人佣金超出这部分的金额，将在过户时以抵扣的形式全部返还给您。",
-"Nuestra tarifa por representar a un comprador es el 1.5% del precio de compra. Todo lo que la comisión del agente del comprador pague por encima de eso regresa a usted como crédito al cierre."
-],
 "Social media ad campaign": [
 "社交媒体广告投放",
 "Campaña de anuncios en redes sociales"
+],
+"Buy with a full team behind you. Sell with a package you choose.": [
+"买房，有整个团队为您护航。卖房，套餐由您自选。",
+"Compre con todo un equipo de su lado. Venda con el paquete que usted elija."
+],
+"Buyers get one point of contact and a vetted local team for every step of the purchase. Sellers pick a listing package and know the fee before signing anything.": [
+"买家只需对接一位经纪人，购房每一步都有经过筛选的本地专业团队支持。卖家选择上市套餐，签约前就清楚费用。",
+"Los compradores tienen un solo punto de contacto y un equipo local verificado para cada paso de la compra. Los vendedores eligen un paquete y conocen la tarifa antes de firmar."
+],
+"One agent. A whole team behind your purchase.": [
+"一位经纪人，背后是为您购房服务的整个团队。",
+"Un agente. Todo un equipo detrás de su compra."
+],
+"Buying a home takes more than an agent. We connect you with trusted local professionals at every step, so you never have to wonder who to call.": [
+"买房不只需要一位经纪人。每一步我们都为您对接值得信赖的本地专业人士，您不必再为该找谁而发愁。",
+"Comprar una casa requiere más que un agente. Le conectamos con profesionales locales de confianza en cada paso, para que nunca tenga que preguntarse a quién llamar."
+],
+"Lenders: loan officers who answer the phone and close on time": [
+"贷款机构：有问必答、按时放款的贷款专员",
+"Prestamistas: oficiales de préstamo que contestan el teléfono y cierran a tiempo"
+],
+"Insurance: a broker who shops multiple carriers for your home": [
+"保险：为您的房屋比较多家保险公司的保险经纪人",
+"Seguros: un corredor que compara varias aseguradoras para su casa"
+],
+"Inspectors: trusted inspectors, scheduled fast inside your contingency window": [
+"验房师：值得信赖的验房师，在您的验房期限内快速安排",
+"Inspectores: inspectores de confianza, agendados rápido dentro de su periodo de contingencia"
+],
+"Contractors: repair and remodel estimates before you commit": [
+"承包商：在您做决定之前提供维修和装修估价",
+"Contratistas: estimados de reparación y remodelación antes de que se comprometa"
+],
+"Property management: guidance if you plan to rent the home out, with full service coming in 2027": [
+"物业管理：如果您打算出租房屋，我们提供指导，全方位服务将于 2027 年推出",
+"Administración de propiedades: orientación si planea rentar la casa, con servicio completo a partir de 2027"
+],
+"Your team": [
+"您的团队",
+"Su equipo"
+],
+"From first tour to after closing": [
+"从第一次看房到过户之后",
+"Desde la primera visita hasta después del cierre"
+],
+"Before you offer": [
+"出价之前",
+"Antes de ofertar"
+],
+"Pre-approval introductions and a contractor's read on repair costs.": [
+"为您引荐贷款预批，并请承包商评估维修成本。",
+"Presentaciones para su preaprobación y la opinión de un contratista sobre los costos de reparación."
+],
+"In escrow": [
+"过户期间",
+"Durante el escrow"
+],
+"Inspections booked, insurance quoted, and your loan kept on schedule.": [
+"安排验房、获取保险报价，并确保贷款按进度推进。",
+"Inspecciones agendadas, seguro cotizado y su préstamo al día."
+],
+"After closing": [
+"过户之后",
+"Después del cierre"
+],
+"Contractor referrals for the work you want done, and rental guidance if you need it.": [
+"为您想做的工程推荐承包商，如有需要还提供出租方面的指导。",
+"Referencias de contratistas para el trabajo que quiera hacer y orientación de renta si la necesita."
+],
+"You always choose your own providers. We receive no referral fees from lenders, insurers, inspectors, or contractors. Your buyer representation fee is agreed in writing before we tour homes.": [
+"服务提供方始终由您自行选择。我们不向贷款机构、保险公司、验房师或承包商收取任何介绍费。买方代理费用会在看房之前以书面形式约定。",
+"Usted siempre elige a sus propios proveedores. No recibimos comisiones por referencia de prestamistas, aseguradoras, inspectores ni contratistas. Su tarifa de representación como comprador se acuerda por escrito antes de visitar casas."
+],
+"Your representation terms or listing package and fee are put in writing before any work starts.": [
+"开始任何工作之前，您的代理条款或上市套餐及费用都会写入书面协议。",
+"Sus términos de representación o paquete de venta y la tarifa se ponen por escrito antes de empezar cualquier trabajo."
+],
+"Buyers get the keys and a team they can keep calling. Sellers pay the fee they chose, nothing added.": [
+"买家拿到钥匙，并拥有一个随时可以联系的团队。卖家只支付所选套餐的费用，没有任何附加费。",
+"Los compradores reciben las llaves y un equipo al que pueden seguir llamando. Los vendedores pagan la tarifa que eligieron, sin cargos adicionales."
+],
+"A full team behind every buyer, and listing packages with the fee published up front.": [
+"每位买家背后都有完整团队，卖家上市套餐费用公开透明。",
+"Un equipo completo detrás de cada comprador y paquetes de venta con la tarifa publicada por adelantado."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
