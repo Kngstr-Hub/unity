@@ -594,7 +594,7 @@ class Component extends DCLogic {
     ];
     const divCards = [
       { id: 'home', num: '01', soon: true, title: 'Property Management', blurb: 'Full-service management for San Diego rental owners.', img: 'assets/photo-living.png' },
-      { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'Buyer rebates at closing and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
+      { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'A full team behind every buyer, and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
       { id: 'construction', num: '03', soon: true, title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
     ].map(d => ({ ...d, onClick: this.go(d.id), bg: 'url("' + d.img + '")',
       cursor: 'pointer', caption: d.soon ? 'Click above to preview now' : 'Available today', capColor: d.soon ? '#5B6878' : '#0A0A0A', dot: d.soon ? '#B9B2A6' : '#A8864F', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
