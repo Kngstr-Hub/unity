@@ -1312,6 +1312,46 @@
 "Join the interest list and we will reach out when construction services open.": [
 "加入意向名单，建筑服务推出时我们会与您联系。",
 "Únase a la lista de interés y le contactaremos cuando abran los servicios de construcción."
+],
+"Remodeling services": [
+"装修服务",
+"Servicios de remodelación"
+],
+"Updates for the home you already own.": [
+"为您现有的房屋焕新。",
+"Mejoras para la casa que ya tiene."
+],
+"Alongside new units, these are the projects our construction service plans to take on in 2027.": [
+"除了加建单元，以下是我们的建筑服务计划于 2027 年承接的项目。",
+"Además de unidades nuevas, estos son los proyectos que nuestro servicio de construcción planea realizar en 2027."
+],
+"Kitchen remodeling": [
+"厨房翻新",
+"Remodelación de cocinas"
+],
+"Bathroom remodeling": [
+"浴室翻新",
+"Remodelación de baños"
+],
+"Flooring": [
+"地板",
+"Pisos"
+],
+"Exterior": [
+"外墙与外观",
+"Exteriores"
+],
+"Windows": [
+"窗户",
+"Ventanas"
+],
+"Doors": [
+"门",
+"Puertas"
+],
+"Painting": [
+"油漆粉刷",
+"Pintura"
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
