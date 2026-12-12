@@ -289,10 +289,6 @@
 "2027 年推出 · 仅供预览 · 暂未提供",
 "Próximamente 2027 · Solo vista previa · Aún no disponible"
 ],
-"Coming 2027.": [
-"2027 年推出。",
-"Próximamente en 2027."
-],
 "Coming soon": [
 "即将推出",
 "Próximamente"
@@ -332,10 +328,6 @@
 "Construction & Remodeling — Unity Group San Diego": [
 "建筑与装修 — Unity Group 圣地亚哥",
 "Construcción y Remodelación — Unity Group San Diego"
-],
-"Construction and remodeling will join the Unity Group family in 2027. We are not offering these services yet.": [
-"建筑与装修业务将于 2027 年加入 Unity Group。目前我们尚未提供这些服务。",
-"Construcción y remodelación se unirán a la familia Unity Group en 2027. Aún no ofrecemos estos servicios."
 ],
 "Contact": [
 "联系",
@@ -905,10 +897,6 @@
 "依照加州法律处理押金",
 "Manejo del depósito de garantía según la ley de CA"
 ],
-"See Buy & Sell": [
-"查看买房与卖房",
-"Ver Compra y Venta"
-],
 "See how it works →": [
 "了解流程 →",
 "Vea cómo funciona →"
@@ -1264,6 +1252,66 @@
 "Remodel it, add to it, or rent it out with the same company, starting 2027.": [
 "从 2027 年起，装修、加建或出租，都可以交给同一家公司。",
 "Remodélela, amplíela o réntela con la misma empresa, a partir de 2027."
+],
+"ADUs and garage conversions, from the company that helps you buy and manage.": [
+"ADU 与车库改建，由帮您买房和管理的同一家公司承建。",
+"ADU y conversiones de garaje, de la misma empresa que le ayuda a comprar y administrar."
+],
+"Adding a unit is one of the most direct ways to raise a property's value and rental income in San Diego. Here is what we expect it to cost when our construction service opens in 2027.": [
+"在圣地亚哥，加建一个单元是提升房产价值和租金收入最直接的方式之一。以下是我们的建筑服务于 2027 年推出时的预计造价。",
+"Agregar una unidad es una de las formas más directas de aumentar el valor y el ingreso por renta de una propiedad en San Diego. Esto es lo que esperamos que cueste cuando nuestro servicio de construcción abra en 2027."
+],
+"Estimated pricing": [
+"预计价格",
+"Precios estimados"
+],
+"Two ways to add a unit.": [
+"加建单元的两种方式。",
+"Dos formas de agregar una unidad."
+],
+"per sq ft": [
+"每平方英尺",
+"por pie²"
+],
+"Example estimates": [
+"估价示例",
+"Ejemplos de estimado"
+],
+"ADU": [
+"ADU（附属住宅单元）",
+"ADU"
+],
+"New construction": [
+"新建",
+"Construcción nueva"
+],
+"A separate accessory dwelling unit built new on your lot.": [
+"在您的地块上新建一个独立的附属住宅单元。",
+"Una unidad de vivienda accesoria independiente, construida nueva en su lote."
+],
+"JADU": [
+"JADU（小型附属住宅单元）",
+"JADU"
+],
+"Garage conversion": [
+"车库改建",
+"Conversión de garaje"
+],
+"Your existing garage converted into a junior accessory dwelling unit.": [
+"将您现有的车库改建为小型附属住宅单元。",
+"Su garaje actual convertido en una unidad de vivienda accesoria junior."
+],
+"Planning-stage estimates for construction only, not a bid. Final pricing depends on design, site conditions, finishes, permits, and utility connections. Construction services are planned for 2027 and are not yet offered.": [
+"以上为规划阶段的施工估价，仅含施工，并非正式报价。最终价格取决于设计、场地条件、装修标准、许可以及水电接入。建筑服务计划于 2027 年推出，目前尚未提供。",
+"Estimados de etapa de planeación solo para la construcción; no son una cotización. El precio final depende del diseño, las condiciones del terreno, los acabados, los permisos y las conexiones de servicios. Los servicios de construcción están previstos para 2027 y aún no se ofrecen."
+],
+"Thinking about an ADU?": [
+"在考虑加建 ADU 吗？",
+"¿Está pensando en una ADU?"
+],
+"Join the interest list and we will reach out when construction services open.": [
+"加入意向名单，建筑服务推出时我们会与您联系。",
+"Únase a la lista de interés y le contactaremos cuando abran los servicios de construcción."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
@@ -1274,6 +1322,7 @@
   var RULES = [
     [/^On a (\$[\d,]+) home$/, function (m) { return lang === 'zh' ? '以 ' + m[1] + ' 的房屋为例' : 'En una casa de ' + m[1]; }],
     [/^(\$[\d,]+) on a (\$[\d,]+) sale$/, function (m) { return lang === 'zh' ? '成交价 ' + m[2] + ' 时为 ' + m[1] : m[1] + ' en una venta de ' + m[2]; }],
+    [/^([\d,]+) sq ft$/, function (m) { return lang === 'zh' ? m[1] + ' 平方英尺' : m[1] + ' pie²'; }],
     [/^(\d+) neighborhoods$/, function (m) { return lang === 'zh' ? m[1] + ' 个社区' : m[1] + ' vecindarios'; }],
     [/^\u201c(.+)\u201d$/, function (m) { var t = look(m[1]); return t == null ? null : '\u201c' + t + '\u201d'; }],
     [/^(Listing fees .*transaction\.) (Premier staging .*)$/, function (m) { var a = look(m[1]), b = look(m[2]); return a == null || b == null ? null : a + (lang === 'zh' ? '' : ' ') + b; }]
