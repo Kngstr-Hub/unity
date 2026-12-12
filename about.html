@@ -179,11 +179,59 @@ input,select,textarea{font-family:inherit}
       </sc-for>
     </div>
   </section>
-  <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px);display:grid;gap:18px;justify-items:start">
-    <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0">Thinking about an ADU?</h2>
-    <p style="margin:0;font-size:16px;line-height:1.65;color:#3A4756;max-width:560px">Join the interest list and we will reach out when construction services open.</p>
-    <button onClick="{{ ctaClick }}" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:13px 26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">Join the interest list</button>
+  <div id="interest-list" style="background:#F4F0EA;scroll-margin-top:90px;margin-top:clamp(56px,7vw,96px)">
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 72px;align-items:start">
+      <div style="display:grid;gap:16px;align-content:start">
+        <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#A8864F;font-weight:600">Construction interest list</div>
+        <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">Tell us about your project.</h2>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:480px">Leave your details and we will reach out when construction services open in 2027. No obligation.</p>
+      </div>
+      <div>
+      <sc-if value="{{ conOpen }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ submitCon }}" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px">
+          <label style="display:grid;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;grid-column:1/-1">Name<input name="Name" type="text" required="{{ reqd }}" placeholder="Jane Smith" autocomplete="name" style="font-size:16px;padding:14px 16px;border:1px solid rgba(10,23,38,.25);border-radius:0;background:#fff;color:#0A0A0A;font-weight:400;outline-color:#0A0A0A"></label>
+          <label style="display:grid;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em">Email<input name="Email" type="email" required="{{ reqd }}" placeholder="you@email.com" autocomplete="email" style="font-size:16px;padding:14px 16px;border:1px solid rgba(10,23,38,.25);border-radius:0;background:#fff;color:#0A0A0A;font-weight:400;outline-color:#0A0A0A"></label>
+          <label style="display:grid;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em">Phone (optional)<input name="Phone" type="tel" placeholder="(619) 555-0100" autocomplete="tel" style="font-size:16px;padding:14px 16px;border:1px solid rgba(10,23,38,.25);border-radius:0;background:#fff;color:#0A0A0A;font-weight:400;outline-color:#0A0A0A"></label>
+          <label style="display:grid;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;grid-column:1/-1">Property address or neighborhood (optional)<input name="Property" type="text" placeholder="e.g. Clairemont" style="font-size:16px;padding:14px 16px;border:1px solid rgba(10,23,38,.25);border-radius:0;background:#fff;color:#0A0A0A;font-weight:400;outline-color:#0A0A0A"></label>
+          <sc-for list="{{ conSelects }}" as="s" hint-placeholder-count="3">
+            <div style="position:relative;display:grid;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;grid-column:{{ s.col }};z-index:{{ s.z }}">
+              <span id="{{ s.labelId }}">{{ s.label }}</span>
+              <input type="hidden" name="{{ s.name }}" value="{{ s.value }}">
+              <button type="button" onClick="{{ s.toggle }}" aria-haspopup="listbox" aria-expanded="{{ s.open }}" aria-labelledby="{{ s.labelId }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;font-size:16px;font-weight:400;letter-spacing:0;padding:14px 16px;color:#0A0A0A;cursor:pointer;border-radius:14px;border:1px solid {{ s.ring }};background:linear-gradient(180deg,rgba(255,255,255,.78),rgba(255,255,255,.46));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(10,23,38,.06);transition:border-color .2s,box-shadow .2s" style-hover="box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 14px rgba(10,23,38,.10)">
+                <span>{{ s.value }}</span>
+                <span aria-hidden="true" style="width:8px;height:8px;border-right:1.5px solid #2E3A32;border-bottom:1.5px solid #2E3A32;transform:{{ s.chev }};transition:transform .25s cubic-bezier(.2,.7,.2,1);margin-right:4px;flex:none"></span>
+              </button>
+              <sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}">
+                <button type="button" aria-label="Close menu" tabindex="-1" onClick="{{ s.close }}" style="position:fixed;inset:0;z-index:1;background:transparent;border:0;padding:0;cursor:default"></button>
+                <div role="listbox" aria-labelledby="{{ s.labelId }}" style="position:absolute;z-index:2;top:calc(100% + 8px);left:0;right:0;padding:6px;display:grid;gap:2px;border-radius:18px;border:1px solid rgba(255,255,255,.7);background:linear-gradient(160deg,rgba(255,255,255,.62),rgba(244,240,234,.42));-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.35),0 24px 60px rgba(10,23,38,.22),0 2px 8px rgba(10,23,38,.08)">
+                  <sc-for list="{{ s.opts }}" as="o" hint-placeholder-count="4">
+                    <button type="button" role="option" aria-selected="{{ o.sel }}" onClick="{{ o.pick }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-radius:12px;padding:12px 14px;font-size:16px;letter-spacing:0;cursor:pointer;color:#0A0A0A;font-weight:{{ o.weight }};background:{{ o.bg }};transition:background .15s" style-hover="background:rgba(46,58,50,.12)">
+                      <span>{{ o.label }}</span><span aria-hidden="true" style="color:#A8864F;font-weight:700">{{ o.mark }}</span>
+                    </button>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+          <input name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <div style="grid-column:1/-1;display:grid;gap:12px;justify-items:start">
+            <button type="submit" style="background:#2E3A32;color:#FFFFFF;border:1px solid #2E3A32;border-radius:0;padding:15px 30px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer" style-hover="background:#0A0A0A;color:#FFFFFF">{{ conBtn }}</button>
+            <sc-if value="{{ conErr }}" hint-placeholder-val="{{ false }}"><span style="font-size:14px;color:#9A2B1E">Something went wrong sending your details. Please try again, or call 858-337-8615.</span></sc-if>
+            <span style="font-size:13px;line-height:1.5;color:#5B6878">We only use your details to follow up about your home plans.</span>
+          </div>
+        </form>
+      </sc-if>
+      <sc-if value="{{ conSent }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBFAF7;border:1px solid rgba(10,23,38,.14);padding:clamp(24px,3vw,36px);display:grid;gap:10px">
+          <h3 style="margin:0;font-family:'Roboto',sans-serif;font-weight:300;font-size:24px">You're on the list.</h3>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#3A4756">Thanks. We will reach out when construction services open.</p>
+        </div>
+      </sc-if>
+      </div>
+    </div>
   </section>
+  </div>
 </sc-if>
 
 <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
@@ -653,12 +701,37 @@ class Component extends DCLogic {
       { name: 'ADU', tag: 'New construction', rate: '$300 – $375', lo: 300, hi: 375, sizes: [500, 750, 1000], blurb: 'A separate accessory dwelling unit built new on your lot.' },
       { name: 'JADU', tag: 'Garage conversion', rate: '$175', lo: 175, hi: 175, sizes: [300, 400, 500], blurb: 'Your existing garage converted into a junior accessory dwelling unit.' },
     ].map(c => ({ ...c, rows: c.sizes.map(s => ({ size: s.toLocaleString('en-US') + ' sq ft', cost: c.lo === c.hi ? usd(s * c.lo) : usd(s * c.lo) + ' – ' + usd(s * c.hi) })) }));
+    const conDefs = [
+      { name: 'Project type', label: 'What kind of project?', col: '1/-1', options: ['ADU (new construction)','JADU (garage conversion)','Kitchen remodeling','Bathroom remodeling','Flooring','Exterior','Windows','Doors','Painting','Other'] },
+      { name: 'Timeline', label: 'When would you like to start?', col: '1/-1', options: ['Early 2027','Mid 2027','Late 2027 or later','Just exploring'] },
+    ];
+    const conVals = this.state.conVals || {}; const conOpenSel = this.state.conOpenSel;
+    const conSelects = conDefs.map((d, i) => { const value = conVals[d.name] || d.options[0]; const open = conOpenSel === d.name; return {
+      name: d.name, label: d.label, col: d.col, value, open, labelId: 'con-sel-' + i, z: open ? 40 : 'auto',
+      ring: open ? '#2E3A32' : 'rgba(10,23,38,.22)', chev: open ? 'translateY(2px) rotate(225deg)' : 'translateY(-2px) rotate(45deg)',
+      toggle: () => this.setState({ conOpenSel: open ? null : d.name }), close: () => this.setState({ conOpenSel: null }),
+      opts: d.options.map(o => ({ label: o, sel: o === value, mark: o === value ? '✓' : '', weight: o === value ? 600 : 400,
+        bg: o === value ? 'rgba(255,255,255,.55)' : 'transparent',
+        pick: () => this.setState(s => ({ conVals: { ...(s.conVals || {}), [d.name]: o }, conOpenSel: null })) })) }; });
+    const submitCon = (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(e.currentTarget).entries());
+      if (data._honey) { this.setState({ conSent: true }); return; }
+      delete data._honey;
+      data.Form = 'Construction interest list';
+      data._subject = 'New construction interest: ' + (data.Name || '');
+      data._template = 'table'; data._captcha = 'false';
+      this.setState({ conBusy: true, conErr: false });
+      fetch('https://formsubmit.co/ajax/KevinK@UnityGroupSD.com', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
+        .then(r => r.json().then(j => { if (!r.ok || String(j.success) === 'false') throw new Error('send failed'); this.setState({ conSent: true, conBusy: false }); }))
+        .catch(() => this.setState({ conErr: true, conBusy: false }));
+    };
     const ib = o => ({ ...o, iconBg: o.icon ? 'url("' + o.icon + '")' : 'none' });
     return {
       nav, regions, allAreas, services: services.map(ib), steps, proof: proof.map(ib), reviews, filters, faqs, creds, values, fields,
       listings: region === 'All' ? all : all.filter(l => l.region === region),
       showSample: this.props.showSampleLabels ?? true,
-      footNav, langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', conCards, conServices: ['Kitchen remodeling','Bathroom remodeling','Flooring','Exterior','Windows','Doors','Painting'].map((name, i) => ({ name, num: String(i + 1).padStart(2, '0') })), divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
+      footNav, langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', conCards, conSelects, submitCon, reqd: true, conOpen: !this.state.conSent, conSent: !!this.state.conSent, conErr: !!this.state.conErr, conBtn: this.state.conBusy ? 'Sending…' : 'Join the interest list', conServices: ['Kitchen remodeling','Bathroom remodeling','Flooring','Exterior','Windows','Doors','Painting'].map((name, i) => ({ name, num: String(i + 1).padStart(2, '0') })), divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
       isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,

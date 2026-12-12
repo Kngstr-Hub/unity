@@ -1305,14 +1305,6 @@
 "以上为规划阶段的施工估价，仅含施工，并非正式报价。最终价格取决于设计、场地条件、装修标准、许可以及水电接入。建筑服务计划于 2027 年推出，目前尚未提供。",
 "Estimados de etapa de planeación solo para la construcción; no son una cotización. El precio final depende del diseño, las condiciones del terreno, los acabados, los permisos y las conexiones de servicios. Los servicios de construcción están previstos para 2027 y aún no se ofrecen."
 ],
-"Thinking about an ADU?": [
-"在考虑加建 ADU 吗？",
-"¿Está pensando en una ADU?"
-],
-"Join the interest list and we will reach out when construction services open.": [
-"加入意向名单，建筑服务推出时我们会与您联系。",
-"Únase a la lista de interés y le contactaremos cuando abran los servicios de construcción."
-],
 "Remodeling services": [
 "装修服务",
 "Servicios de remodelación"
@@ -1352,6 +1344,66 @@
 "Painting": [
 "油漆粉刷",
 "Pintura"
+],
+"What kind of project?": [
+"您想做什么类型的项目？",
+"¿Qué tipo de proyecto?"
+],
+"When would you like to start?": [
+"您希望何时开始？",
+"¿Cuándo le gustaría empezar?"
+],
+"ADU (new construction)": [
+"ADU（新建）",
+"ADU (construcción nueva)"
+],
+"JADU (garage conversion)": [
+"JADU（车库改建）",
+"JADU (conversión de garaje)"
+],
+"Other": [
+"其他",
+"Otro"
+],
+"Early 2027": [
+"2027 年初",
+"Principios de 2027"
+],
+"Mid 2027": [
+"2027 年中",
+"Mediados de 2027"
+],
+"Late 2027 or later": [
+"2027 年底或更晚",
+"Finales de 2027 o después"
+],
+"Just exploring": [
+"只是先了解一下",
+"Solo estoy explorando"
+],
+"Property address or neighborhood (optional)": [
+"房产地址或社区（选填）",
+"Dirección o vecindario (opcional)"
+],
+"e.g. Clairemont": [
+"例如 Clairemont",
+"p. ej. Clairemont"
+],
+"Construction interest list": [
+"建筑意向登记",
+"Lista de interés de construcción"
+],
+"Tell us about your project.": [
+"告诉我们您的项目。",
+"Cuéntenos sobre su proyecto."
+],
+"Leave your details and we will reach out when construction services open in 2027. No obligation.": [
+"留下您的信息，建筑服务于 2027 年推出时我们会与您联系。无需承担任何义务。",
+"Deje sus datos y le contactaremos cuando abran los servicios de construcción en 2027. Sin compromiso."
+],
+"Thanks. We will reach out when construction services open.": [
+"谢谢。建筑服务推出时我们会与您联系。",
+"Gracias. Le contactaremos cuando abran los servicios de construcción."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
