@@ -1404,6 +1404,14 @@
 "Thanks. We will reach out when construction services open.": [
 "谢谢。建筑服务推出时我们会与您联系。",
 "Gracias. Le contactaremos cuando abran los servicios de construcción."
+],
+"Licensed contractor": [
+"持牌承包商",
+"Contratista con licencia"
+],
+"CSLB Lic. #1132009 · Class B General Building Contractor": [
+"CSLB 执照号 #1132009 · B 类综合建筑承包商",
+"CSLB Lic. #1132009 · Clase B, Contratista General de Construcción"
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
