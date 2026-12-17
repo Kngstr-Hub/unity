@@ -1357,10 +1357,6 @@
 "告诉我们您的项目。",
 "Cuéntenos sobre su proyecto."
 ],
-"UnityGroup · Construction performed by JC General Construction · CSLB License #1132009 · Class B General Building": [
-"UnityGroup · 建筑工程由 JC General Construction 承建 · CSLB 执照号 #1132009 · B 类综合建筑",
-"UnityGroup · Construcción realizada por JC General Construction · Licencia CSLB #1132009 · Clase B, Construcción General"
-],
 "See pricing →": [
 "查看价格 →",
 "Ver precios →"
@@ -1409,9 +1405,13 @@
 "现在就可以装修或加建单元，从 2027 年起还可以交给我们出租。",
 "Remodélela o agregue una unidad ahora, y réntela con nosotros a partir de 2027."
 ],
-"You always choose your own providers. Construction is performed by JC General Construction, CSLB License #1132009. Property management is planned for 2027 and is not yet offered.": [
-"服务提供方始终由您自行选择。建筑工程由 JC General Construction 承建，CSLB 执照号 #1132009。物业管理计划于 2027 年推出，目前尚未提供。",
-"Usted siempre elige a sus propios proveedores. La construcción es realizada por JC General Construction, licencia CSLB #1132009. La administración de propiedades está prevista para 2027 y aún no se ofrece."
+"CSLB License #1132009 · UnityGroup · JC General Construction · Class B General Building": [
+"CSLB 执照号 #1132009 · UnityGroup · JC General Construction · B 类综合建筑",
+"Licencia CSLB #1132009 · UnityGroup · JC General Construction · Clase B, Construcción General"
+],
+"You always choose your own providers. Property management is planned for 2027 and is not yet offered.": [
+"服务提供方始终由您自行选择。物业管理计划于 2027 年推出，目前尚未提供。",
+"Usted siempre elige a sus propios proveedores. La administración de propiedades está prevista para 2027 y aún no se ofrece."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
