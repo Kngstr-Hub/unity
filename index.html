@@ -111,7 +111,7 @@ input,select,textarea{font-family:inherit}
     <div style="display:grid;gap:14px;justify-items:center;text-align:center;margin-bottom:clamp(40px,5vw,64px)">
       <h1 style="margin:0;font-family:'Roboto',sans-serif;font-size:clamp(30px,6vw,68px);letter-spacing:.24em;line-height:1.05;margin-right:-.24em"><span style="font-weight:700">UNITY</span><span style="font-weight:300">GROUP</span></h1>
       <div style="font-size:clamp(10px,1.2vw,13px);letter-spacing:.5em;text-transform:uppercase;margin-right:-.5em">Real Estate · San Diego</div>
-      <p style="margin:18px 0 0;font-size:17px;line-height:1.65;color:#3A4756;max-width:560px">Helping San Diego buyers and sellers today. Property management and construction services are coming in 2027.</p>
+      <p style="margin:18px 0 0;font-size:17px;line-height:1.65;color:#3A4756;max-width:560px">Buying, selling, and construction in San Diego today. Property management is coming in 2027.</p>
       <div role="group" aria-label="Language" style="margin-top:22px;display:inline-flex;gap:4px;padding:5px;border-radius:999px;border:1px solid rgba(10,23,38,.14);background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(255,255,255,.45));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 20px rgba(10,23,38,.08)">
         <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button onClick="{{ l.pick }}" aria-pressed="{{ l.on }}" style="border:0;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;background:{{ l.bg }};color:{{ l.fg }};transition:background .2s,color .2s">{{ l.full }}</button></sc-for>
       </div>
@@ -140,12 +140,7 @@ input,select,textarea{font-family:inherit}
   <section data-screen-label="Construction" style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px) clamp(40px,5vw,64px)">
     <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#5B6878;font-weight:500;margin-bottom:22px">Construction &amp; Remodeling</div>
     <h1 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;margin:0 0 26px;max-width:960px;text-wrap:balance">ADUs and garage conversions, from the company that helps you buy and manage.</h1>
-    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:680px;margin:0">Adding a unit is one of the most direct ways to raise a property's value and rental income in San Diego. Here is what we expect it to cost when our construction service opens in 2027.</p>
-    <div style="margin-top:30px;display:inline-grid;gap:6px;padding:16px 22px;border:1px solid rgba(10,23,38,.25);border-left:3px solid #A8864F;background:#FFFFFF">
-      <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#A8864F;font-weight:600">Licensed contractor</span>
-      <span style="font-size:18px;font-weight:600">JC General Construction</span>
-      <span style="font-size:14px;color:#3A4756">CSLB Lic. #1132009 · Class B General Building Contractor</span>
-    </div>
+    <p style="font-size:16px;line-height:1.7;color:#3A4756;max-width:680px;margin:0">Adding a unit is one of the most direct ways to raise a property's value and rental income in San Diego. Here is what it typically costs to build.</p>
   </section>
   <div style="background:#2E3A32;color:#FFFFFF">
   <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px)">
@@ -172,13 +167,13 @@ input,select,textarea{font-family:inherit}
         </div>
       </sc-for>
     </div>
-    <p style="margin:28px 0 0;font-size:13px;line-height:1.6;color:#B9C1B4;max-width:820px">Planning-stage estimates for construction only, not a bid. Final pricing depends on design, site conditions, finishes, permits, and utility connections. Construction services are planned for 2027 and are not yet offered.</p>
+    <p style="margin:28px 0 0;font-size:13px;line-height:1.6;color:#B9C1B4;max-width:820px">Planning-stage estimates for construction only, not a bid. Final pricing depends on design, site conditions, finishes, permits, and utility connections.</p>
   </section>
   </div>
   <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px) 0">
     <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#A8864F;font-weight:600;margin-bottom:18px">Remodeling services</div>
     <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0 0 14px;text-wrap:balance">Updates for the home you already own.</h2>
-    <p style="margin:0 0 34px;font-size:16px;line-height:1.65;color:#3A4756;max-width:620px">Alongside new units, these are the projects our construction service plans to take on in 2027.</p>
+    <p style="margin:0 0 34px;font-size:16px;line-height:1.65;color:#3A4756;max-width:620px">Alongside new units, these are the remodeling projects we take on.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 40px">
       <sc-for list="{{ conServices }}" as="sv" hint-placeholder-count="7">
         <div style="display:flex;align-items:baseline;gap:14px;padding:18px 0;border-top:1px solid rgba(10,23,38,.3)"><span style="font-family:'Roboto',sans-serif;font-weight:300;font-size:15px;color:#A8864F">{{ sv.num }}</span><span style="font-size:18px;font-weight:600">{{ sv.name }}</span></div>
@@ -191,7 +186,7 @@ input,select,textarea{font-family:inherit}
       <div style="display:grid;gap:16px;align-content:start">
         <div style="font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#A8864F;font-weight:600">Construction interest list</div>
         <h2 style="font-family:'Roboto',sans-serif;font-weight:300;font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:0;text-wrap:balance">Tell us about your project.</h2>
-        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:480px">Leave your details and we will reach out when construction services open in 2027. No obligation.</p>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#3A4756;max-width:480px">Leave your details and we will follow up about your project. No obligation.</p>
       </div>
       <div>
       <sc-if value="{{ conOpen }}" hint-placeholder-val="{{ true }}">
@@ -231,13 +226,14 @@ input,select,textarea{font-family:inherit}
       <sc-if value="{{ conSent }}" hint-placeholder-val="{{ false }}">
         <div style="background:#FBFAF7;border:1px solid rgba(10,23,38,.14);padding:clamp(24px,3vw,36px);display:grid;gap:10px">
           <h3 style="margin:0;font-family:'Roboto',sans-serif;font-weight:300;font-size:24px">You're on the list.</h3>
-          <p style="margin:0;font-size:16px;line-height:1.6;color:#3A4756">Thanks. We will reach out when construction services open.</p>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#3A4756">Thanks. We will be in touch about your project shortly.</p>
         </div>
       </sc-if>
       </div>
     </div>
   </section>
   </div>
+  <div style="border-top:1px solid rgba(10,23,38,.14)"><p style="max-width:1240px;margin:0 auto;padding:26px clamp(20px,4vw,48px);font-size:14px;line-height:1.6;color:#3A4756;text-align:center">UnityGroup · Construction performed by JC General Construction · CSLB License #1132009 · Class B General Building</p></div>
 </sc-if>
 
 <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
@@ -691,7 +687,7 @@ class Component extends DCLogic {
     const divCards = [
       { id: 'home', num: '01', soon: true, title: 'Property Management', blurb: 'Full-service management for San Diego rental owners.', img: 'assets/photo-living.png' },
       { id: 'realtor', num: '02', soon: false, title: 'Buy & Sell', blurb: 'A full team behind every buyer, and listing packages with the fee published up front.', cta: 'See how it works →', img: 'assets/photo-backyard.png' },
-      { id: 'construction', num: '03', soon: true, title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
+      { id: 'construction', num: '03', soon: false, cta: 'See pricing →', title: 'Construction & Remodeling', blurb: 'Renovation and building projects, from plans to final walkthrough.', img: 'assets/hero-interior.png' },
     ].map(d => ({ ...d, onClick: this.go(d.id), bg: 'url("' + d.img + '")',
       cursor: 'pointer', caption: d.soon ? 'Click above to preview now' : 'Available today', capColor: d.soon ? '#5B6878' : '#0A0A0A', dot: d.soon ? '#B9B2A6' : '#A8864F', badgeDisplay: d.soon ? 'block' : 'none', textOp: 1, cta: d.soon ? 'Check it now →' : d.cta,
       shade: d.soon ? 'linear-gradient(180deg,rgba(20,26,22,.50) 0%,rgba(10,10,10,.82) 100%)' : 'linear-gradient(180deg,rgba(10,10,10,0) 35%,rgba(10,10,10,.78) 100%)' }));
@@ -709,7 +705,7 @@ class Component extends DCLogic {
     ].map(c => ({ ...c, rows: c.sizes.map(s => ({ size: s.toLocaleString('en-US') + ' sq ft', cost: c.lo === c.hi ? usd(s * c.lo) : usd(s * c.lo) + ' – ' + usd(s * c.hi) })) }));
     const conDefs = [
       { name: 'Project type', label: 'What kind of project?', col: '1/-1', options: ['ADU (new construction)','JADU (garage conversion)','Kitchen remodeling','Bathroom remodeling','Flooring','Exterior','Windows','Doors','Painting','Other'] },
-      { name: 'Timeline', label: 'When would you like to start?', col: '1/-1', options: ['Early 2027','Mid 2027','Late 2027 or later','Just exploring'] },
+      { name: 'Timeline', label: 'When would you like to start?', col: '1/-1', options: ['As soon as possible','Within 3 months','3–6 months','Just exploring'] },
     ];
     const conVals = this.state.conVals || {}; const conOpenSel = this.state.conOpenSel;
     const conSelects = conDefs.map((d, i) => { const value = conVals[d.name] || d.options[0]; const open = conOpenSel === d.name; return {
@@ -737,14 +733,14 @@ class Component extends DCLogic {
       nav, regions, allAreas, services: services.map(ib), steps, proof: proof.map(ib), reviews, filters, faqs, creds, values, fields,
       listings: region === 'All' ? all : all.filter(l => l.region === region),
       showSample: this.props.showSampleLabels ?? true,
-      footNav, langs, sideTags: (pm || page === 'construction') ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', conCards, conSelects, submitCon, reqd: true, conOpen: !this.state.conSent, conSent: !!this.state.conSent, conErr: !!this.state.conErr, conBtn: this.state.conBusy ? 'Sending…' : 'Join the interest list', conServices: ['Kitchen remodeling','Bathroom remodeling','Flooring','Exterior','Windows','Doors','Painting'].map((name, i) => ({ name, num: String(i + 1).padStart(2, '0') })), divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
+      footNav, langs, sideTags: pm ? [{ edge: 'left', rot: curLang === 'zh' ? '0deg' : '180deg' }, { edge: 'right', rot: '0deg' }] : [], isLanding: page === 'landing', isConstruction: page === 'construction', conCards, conSelects, submitCon, reqd: true, conOpen: !this.state.conSent, conSent: !!this.state.conSent, conErr: !!this.state.conErr, conBtn: this.state.conBusy ? 'Sending…' : 'Join the interest list', conServices: ['Kitchen remodeling','Bathroom remodeling','Flooring','Exterior','Windows','Doors','Painting'].map((name, i) => ({ name, num: String(i + 1).padStart(2, '0') })), divCards, brandSub1, brandSub2, goLanding: this.go('landing'),
       isHome: page === 'home', isServices: page === 'services', isAreas: page === 'areas', isRentals: page === 'rentals',
       isAbout: page === 'about', isFaq: page === 'faq', isContact: page === 'contact', notContact: false,
       sent: this.state.sent, notSent: !this.state.sent,
       submit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
       resetForm: () => this.setState({ sent: false }),
       isMobile: this.state.mobile, isDesktop: !this.state.mobile, menuOpen: open, menuHidden: !open, menuLabel: open ? 'Close menu' : 'Open menu',
-      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), mobileNav, mGoContact: this.go('contact'), ctaClick: toLead, ctaLabel: 'Join the interest list', isSoon: pm || page === 'construction', dimOp: pm ? 0.55 : 1, dimFilter: pm ? 'grayscale(.35)' : 'none', goRealtor: this.go('realtor'),
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), mobileNav, mGoContact: this.go('contact'), ctaClick: toLead, ctaLabel: 'Join the interest list', isSoon: pm, dimOp: pm ? 0.55 : 1, dimFilter: pm ? 'grayscale(.35)' : 'none', goRealtor: this.go('realtor'),
       menuOpacity: open ? 1 : 0, menuVis: open ? 'visible' : 'hidden', footOp: open ? 1 : 0, footTf: open ? 'none' : 'translateY(14px)',
       barTop: open ? '22px' : '17px', barBot: open ? '22px' : '27px', barTopT: open ? 'rotate(45deg)' : 'none', barBotT: open ? 'rotate(-45deg)' : 'none',
       goHome: this.go('home'), goServices: this.go('services'), goAreas: this.go('areas'), goAbout: this.go('about'), goContact: this.go('contact'),

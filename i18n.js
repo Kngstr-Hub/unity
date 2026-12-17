@@ -497,10 +497,6 @@
 "省心持有",
 "Propiedad sin preocupaciones"
 ],
-"Helping San Diego buyers and sellers today. Property management and construction services are coming in 2027.": [
-"目前为圣地亚哥的买家和卖家提供服务。物业管理和建筑服务将于 2027 年推出。",
-"Hoy ayudamos a compradores y vendedores en San Diego. La administración de propiedades y la construcción llegan en 2027."
-],
 "Homes for lease.": [
 "待租房源。",
 "Casas en renta."
@@ -1201,17 +1197,9 @@
 "一家公司，买房、建造、管理一站式服务。",
 "Una sola empresa para comprar, construir y administrar."
 ],
-"Most agents hand you the keys and move on. Unity Group is built to stay with your home: we help you buy it today, and from 2027 our own construction and property management services can help you improve it and rent it out.": [
-"大多数经纪人交完钥匙就离开了。Unity Group 的定位是长期陪伴您的房产：今天我们帮您买房，从 2027 年起，我们自己的建筑和物业管理服务还能帮您改善房屋并出租。",
-"La mayoría de los agentes entregan las llaves y se van. Unity Group está hecho para seguir con su casa: hoy le ayudamos a comprarla y, a partir de 2027, nuestros propios servicios de construcción y administración de propiedades podrán ayudarle a mejorarla y rentarla."
-],
 "Buy: full representation from your first tour to closing day": [
 "买房：从第一次看房到过户当天的全程代理",
 "Comprar: representación completa desde la primera visita hasta el día del cierre"
-],
-"Build: construction and remodeling from the same company, coming 2027": [
-"建造：同一家公司提供建筑与装修服务，2027 年推出",
-"Construir: construcción y remodelación de la misma empresa, a partir de 2027"
 ],
 "Manage: property management for owners who rent, coming 2027": [
 "管理：为出租房业主提供物业管理，2027 年推出",
@@ -1241,17 +1229,9 @@
 "一家公司，覆盖每个阶段",
 "Una empresa, cada etapa"
 ],
-"You always choose your own providers. Construction and property management services are planned for 2027 and are not yet offered.": [
-"服务提供方始终由您自行选择。建筑和物业管理服务计划于 2027 年推出，目前尚未提供。",
-"Usted siempre elige a sus propios proveedores. Los servicios de construcción y administración de propiedades están previstos para 2027 y aún no se ofrecen."
-],
 "We find the home, run the numbers, and line up your financing.": [
 "我们为您找房、核算数字，并安排好贷款。",
 "Encontramos la casa, hacemos los números y preparamos su financiamiento."
-],
-"Remodel it, add to it, or rent it out with the same company, starting 2027.": [
-"从 2027 年起，装修、加建或出租，都可以交给同一家公司。",
-"Remodélela, amplíela o réntela con la misma empresa, a partir de 2027."
 ],
 "ADUs and garage conversions, from the company that helps you buy and manage.": [
 "ADU 与车库改建，由帮您买房和管理的同一家公司承建。",
@@ -1301,10 +1281,6 @@
 "将您现有的车库改建为小型附属住宅单元。",
 "Su garaje actual convertido en una unidad de vivienda accesoria junior."
 ],
-"Planning-stage estimates for construction only, not a bid. Final pricing depends on design, site conditions, finishes, permits, and utility connections. Construction services are planned for 2027 and are not yet offered.": [
-"以上为规划阶段的施工估价，仅含施工，并非正式报价。最终价格取决于设计、场地条件、装修标准、许可以及水电接入。建筑服务计划于 2027 年推出，目前尚未提供。",
-"Estimados de etapa de planeación solo para la construcción; no son una cotización. El precio final depende del diseño, las condiciones del terreno, los acabados, los permisos y las conexiones de servicios. Los servicios de construcción están previstos para 2027 y aún no se ofrecen."
-],
 "Remodeling services": [
 "装修服务",
 "Servicios de remodelación"
@@ -1312,10 +1288,6 @@
 "Updates for the home you already own.": [
 "为您现有的房屋焕新。",
 "Mejoras para la casa que ya tiene."
-],
-"Alongside new units, these are the projects our construction service plans to take on in 2027.": [
-"除了加建单元，以下是我们的建筑服务计划于 2027 年承接的项目。",
-"Además de unidades nuevas, estos son los proyectos que nuestro servicio de construcción planea realizar en 2027."
 ],
 "Kitchen remodeling": [
 "厨房翻新",
@@ -1365,18 +1337,6 @@
 "其他",
 "Otro"
 ],
-"Early 2027": [
-"2027 年初",
-"Principios de 2027"
-],
-"Mid 2027": [
-"2027 年中",
-"Mediados de 2027"
-],
-"Late 2027 or later": [
-"2027 年底或更晚",
-"Finales de 2027 o después"
-],
 "Just exploring": [
 "只是先了解一下",
 "Solo estoy explorando"
@@ -1397,21 +1357,61 @@
 "告诉我们您的项目。",
 "Cuéntenos sobre su proyecto."
 ],
-"Leave your details and we will reach out when construction services open in 2027. No obligation.": [
-"留下您的信息，建筑服务于 2027 年推出时我们会与您联系。无需承担任何义务。",
-"Deje sus datos y le contactaremos cuando abran los servicios de construcción en 2027. Sin compromiso."
+"UnityGroup · Construction performed by JC General Construction · CSLB License #1132009 · Class B General Building": [
+"UnityGroup · 建筑工程由 JC General Construction 承建 · CSLB 执照号 #1132009 · B 类综合建筑",
+"UnityGroup · Construcción realizada por JC General Construction · Licencia CSLB #1132009 · Clase B, Construcción General"
 ],
-"Thanks. We will reach out when construction services open.": [
-"谢谢。建筑服务推出时我们会与您联系。",
-"Gracias. Le contactaremos cuando abran los servicios de construcción."
+"See pricing →": [
+"查看价格 →",
+"Ver precios →"
 ],
-"Licensed contractor": [
-"持牌承包商",
-"Contratista con licencia"
+"Here is what it typically costs to build.": [
+"以下是通常的建造费用。",
+"Esto es lo que normalmente cuesta construirla."
 ],
-"CSLB Lic. #1132009 · Class B General Building Contractor": [
-"CSLB 执照号 #1132009 · B 类综合建筑承包商",
-"CSLB Lic. #1132009 · Clase B, Contratista General de Construcción"
+"Planning-stage estimates for construction only, not a bid. Final pricing depends on design, site conditions, finishes, permits, and utility connections.": [
+"以上为规划阶段的施工估价，仅含施工，并非正式报价。最终价格取决于设计、场地条件、装修标准、许可以及水电接入。",
+"Estimados de etapa de planeación solo para la construcción; no son una cotización. El precio final depende del diseño, las condiciones del terreno, los acabados, los permisos y las conexiones de servicios."
+],
+"Alongside new units, these are the remodeling projects we take on.": [
+"除了加建单元，我们还承接以下装修项目。",
+"Además de unidades nuevas, estos son los proyectos de remodelación que realizamos."
+],
+"Leave your details and we will follow up about your project. No obligation.": [
+"留下您的信息，我们会就您的项目与您联系。无需承担任何义务。",
+"Deje sus datos y le daremos seguimiento sobre su proyecto. Sin compromiso."
+],
+"Thanks. We will be in touch about your project shortly.": [
+"谢谢。我们会尽快就您的项目与您联系。",
+"Gracias. Pronto nos pondremos en contacto sobre su proyecto."
+],
+"Buying, selling, and construction in San Diego today. Property management is coming in 2027.": [
+"目前在圣地亚哥提供买房、卖房和建筑服务。物业管理将于 2027 年推出。",
+"Compra, venta y construcción en San Diego hoy. La administración de propiedades llega en 2027."
+],
+"As soon as possible": [
+"尽快",
+"Lo antes posible"
+],
+"Within 3 months": [
+"3 个月内",
+"En menos de 3 meses"
+],
+"Most agents hand you the keys and move on. Unity Group is built to stay with your home: we help you buy it, our construction team can improve it, and from 2027 our property management service can help you rent it out.": [
+"大多数经纪人交完钥匙就离开了。Unity Group 的定位是长期陪伴您的房产：我们帮您买房，我们的建筑团队可以为您改善房屋，从 2027 年起，我们的物业管理服务还能帮您出租。",
+"La mayoría de los agentes entregan las llaves y se van. Unity Group está hecho para seguir con su casa: le ayudamos a comprarla, nuestro equipo de construcción puede mejorarla y, a partir de 2027, nuestro servicio de administración de propiedades podrá ayudarle a rentarla."
+],
+"Build: ADUs, garage conversions, and remodeling through our licensed construction partner": [
+"建造：通过我们的持牌建筑合作方提供 ADU、车库改建和装修服务",
+"Construir: ADU, conversiones de garaje y remodelación con nuestro socio constructor con licencia"
+],
+"Remodel it or add a unit now, and rent it out with us from 2027.": [
+"现在就可以装修或加建单元，从 2027 年起还可以交给我们出租。",
+"Remodélela o agregue una unidad ahora, y réntela con nosotros a partir de 2027."
+],
+"You always choose your own providers. Construction is performed by JC General Construction, CSLB License #1132009. Property management is planned for 2027 and is not yet offered.": [
+"服务提供方始终由您自行选择。建筑工程由 JC General Construction 承建，CSLB 执照号 #1132009。物业管理计划于 2027 年推出，目前尚未提供。",
+"Usted siempre elige a sus propios proveedores. La construcción es realizada por JC General Construction, licencia CSLB #1132009. La administración de propiedades está prevista para 2027 y aún no se ofrece."
 ]
 };
   var IDX = { zh: 0, es: 1 }, LANGS = ['en', 'zh', 'es'], KEY = 'unity-lang';
